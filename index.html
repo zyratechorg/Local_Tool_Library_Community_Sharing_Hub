@@ -58,7 +58,7 @@
   <!-- Mobile Nav Drawer -->
   <div class="mobile-nav-drawer">
     <ul class="mobile-menu-list">
-      <li><a href="index.html" class="mobile-menu-link">Home <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="index.html" class="mobile-menu-link active">Home <i class="bi bi-chevron-right"></i></a></li>
       <li><a href="home2.html" class="mobile-menu-link">Home 2 <i class="bi bi-chevron-right"></i></a></li>
       <li><a href="about.html" class="mobile-menu-link">About Us <i class="bi bi-chevron-right"></i></a></li>
       <li><a href="catalog.html" class="mobile-menu-link">Catalog <i class="bi bi-chevron-right"></i></a></li>
@@ -89,11 +89,40 @@
       <div class="container">
         <div class="hero-grid">
           <div class="hero-content">
-            <div class="eyebrow">TOOLHUB & Community Sharing</div>
-            <h1 class="hero-title">BORROW THE TOOL.<br><span>BUILD THE THING.</span></h1>
+            <!-- Animated Background Floating Tools -->
+            <div class="floating-tools-bg" aria-hidden="true">
+              <i class="bi bi-wrench-adjustable floating-icon icon-spanner"></i>
+              <i class="bi bi-screwdriver floating-icon icon-driver"></i>
+              <i class="bi bi-gear-fill floating-icon icon-gear"></i>
+              <i class="bi bi-hammer floating-icon icon-hammer"></i>
+            </div>
+
+            <div class="eyebrow"><i class="bi bi-tools"></i> TOOLHUB & Community Sharing</div>
+            <h1 class="hero-title">
+              BORROW THE <span id="hero-rotating-tool" class="rotating-tool-pill"><i class="bi bi-wrench-adjustable animated-tool-icon"></i> SPANNER</span>.<br>
+              <span class="gradient-headline">BUILD THE THING.</span>
+            </h1>
             <p class="hero-desc">
               A neighborhood tool library that gives members access to useful equipment without asking everyone to buy and store everything themselves.
             </p>
+
+            <!-- Interactive Quick Tools Ticker Bar -->
+            <div class="hero-quick-tools-bar">
+              <span class="quick-tools-label">Popular Borrowables:</span>
+              <a href="catalog.html" class="quick-tool-chip chip-spanner" title="Spanners & Wrenches">
+                <i class="bi bi-wrench-adjustable spin-hover"></i> Spanners
+              </a>
+              <a href="catalog.html" class="quick-tool-chip chip-driver" title="Screwdrivers & Bits">
+                <i class="bi bi-screwdriver tilt-hover"></i> Screwdrivers
+              </a>
+              <a href="catalog.html" class="quick-tool-chip chip-drill" title="Power Drills & Drivers">
+                <i class="bi bi-tools pulse-hover"></i> Drills
+              </a>
+              <a href="catalog.html" class="quick-tool-chip chip-saw" title="Circular & Miter Saws">
+                <i class="bi bi-disc rotate-hover"></i> Saws
+              </a>
+            </div>
+
             <div class="hero-actions">
               <a href="catalog.html" class="btn btn-primary"><i class="bi bi-search"></i> Browse Tools</a>
               <a href="how-it-works.html" class="btn btn-secondary"><i class="bi bi-info-circle"></i> How It Works</a>
@@ -101,7 +130,7 @@
           </div>
 
           <div class="hero-media">
-            <img src="assets/images/hero-community.webp" alt="Neighborhood community workshop and organized tool library shelves" class="hero-img">
+            <img src="assets/images/1.png" alt="Neighborhood community workshop and organized tool library shelves" class="hero-img">
             <div class="hero-overlay-tag hero-tag-1">
               <div class="hero-tag-icon"><i class="bi bi-box-seam-fill"></i></div>
               <div>
@@ -169,7 +198,7 @@
 
         <div class="categories-grid">
           <div class="category-card">
-            <div class="category-thumb"><img src="assets/images/hand-tools.webp" alt="Hand Tools"></div>
+            <div class="category-thumb"><img src="assets/images/7.png" alt="Hand Tools"></div>
             <div class="category-content">
               <span class="category-count">112 Items</span>
               <h3>Hand Tools</h3>
@@ -179,7 +208,7 @@
           </div>
 
           <div class="category-card">
-            <div class="category-thumb"><img src="assets/images/power-tools.webp" alt="Power Tools"></div>
+            <div class="category-thumb"><img src="assets/images/6.png" alt="Power Tools"></div>
             <div class="category-content">
               <span class="category-count">94 Items</span>
               <h3>Power Tools</h3>
@@ -189,7 +218,7 @@
           </div>
 
           <div class="category-card">
-            <div class="category-thumb"><img src="assets/images/gardening-tools.webp" alt="Gardening"></div>
+            <div class="category-thumb"><img src="assets/images/8.png" alt="Gardening"></div>
             <div class="category-content">
               <span class="category-count">86 Items</span>
               <h3>Gardening</h3>
@@ -199,7 +228,7 @@
           </div>
 
           <div class="category-card">
-            <div class="category-thumb"><img src="assets/images/woodworking.webp" alt="Woodworking"></div>
+            <div class="category-thumb"><img src="assets/images/9.png" alt="Woodworking"></div>
             <div class="category-content">
               <span class="category-count">65 Items</span>
               <h3>Woodworking</h3>
@@ -209,7 +238,7 @@
           </div>
 
           <div class="category-card">
-            <div class="category-thumb"><img src="assets/images/tool-library.webp" alt="Painting"></div>
+            <div class="category-thumb"><img src="assets/images/12.png" alt="Painting"></div>
             <div class="category-content">
               <span class="category-count">42 Items</span>
               <h3>Painting</h3>
@@ -219,7 +248,7 @@
           </div>
 
           <div class="category-card">
-            <div class="category-thumb"><img src="assets/images/diy-project.webp" alt="Plumbing"></div>
+            <div class="category-thumb"><img src="assets/images/11.png" alt="Plumbing"></div>
             <div class="category-content">
               <span class="category-count">38 Items</span>
               <h3>Plumbing</h3>
@@ -229,7 +258,7 @@
           </div>
 
           <div class="category-card">
-            <div class="category-thumb"><img src="assets/images/member-workshop.webp" alt="Electrical"></div>
+            <div class="category-thumb"><img src="assets/images/15.png" alt="Electrical"></div>
             <div class="category-content">
               <span class="category-count">29 Items</span>
               <h3>Electrical</h3>
@@ -239,7 +268,7 @@
           </div>
 
           <div class="category-card">
-            <div class="category-thumb"><img src="assets/images/workshop-community.webp" alt="Outdoor & Camping"></div>
+            <div class="category-thumb"><img src="assets/images/14.png" alt="Outdoor & Camping"></div>
             <div class="category-content">
               <span class="category-count">21 Items</span>
               <h3>Outdoor & Camping</h3>
@@ -377,7 +406,7 @@
 
         <div class="stories-grid">
           <div class="story-card">
-            <img src="assets/images/gardening-tools.webp" alt="Garden Revival Project" class="story-img">
+            <img src="assets/images/22.png" alt="Garden Revival Project" class="story-img">
             <div class="story-body">
               <span class="badge badge-available"><i class="bi bi-flower1"></i> Backyard Garden</span>
               <h3>Garden Revival</h3>
@@ -388,7 +417,7 @@
           </div>
 
           <div class="story-card">
-            <img src="assets/images/diy-project.webp" alt="Furniture Building Project" class="story-img">
+            <img src="assets/images/18.png" alt="Furniture Building Project" class="story-img">
             <div class="story-body">
               <span class="badge badge-reserved"><i class="bi bi-hammer"></i> DIY Carpentry</span>
               <h3>First Furniture Build</h3>
@@ -399,7 +428,7 @@
           </div>
 
           <div class="story-card">
-            <img src="assets/images/tool-library.webp" alt="Home Repair Weekend" class="story-img">
+            <img src="assets/images/24.png" alt="Home Repair Weekend" class="story-img">
             <div class="story-body">
               <span class="badge badge-available"><i class="bi bi-wrench"></i> Home Repair</span>
               <h3>Home Repair Weekend</h3>

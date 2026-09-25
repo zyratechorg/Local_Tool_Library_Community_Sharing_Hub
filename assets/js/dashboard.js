@@ -238,7 +238,7 @@ function renderBorrowedView() {
       dueDate: "Sep 28, 2026",
       daysLeft: 2,
       location: "Northside Tool Library",
-      image: "assets/images/power-tools.webp",
+      image: "assets/images/34.png",
       alert: true
     },
     {
@@ -248,7 +248,7 @@ function renderBorrowedView() {
       dueDate: "Oct 02, 2026",
       daysLeft: 6,
       location: "Eastside Branch",
-      image: "assets/images/woodworking.webp",
+      image: "assets/images/36.png",
       alert: false
     },
     {
@@ -258,7 +258,7 @@ function renderBorrowedView() {
       dueDate: "Oct 05, 2026",
       daysLeft: 9,
       location: "West End Hub",
-      image: "assets/images/gardening-tools.webp",
+      image: "assets/images/42.png",
       alert: false
     }
   ];

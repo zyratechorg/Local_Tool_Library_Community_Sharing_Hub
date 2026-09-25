@@ -11,7 +11,7 @@ const INITIAL_TOOLS = [
     category: "Power Tools",
     location: "Northside Tool Library",
     availability: "Available",
-    image: "assets/images/power-tools.webp",
+    image: "assets/images/34.png",
     description: "High-torque 18V cordless drill with 2 rechargeable batteries, charger, and keyless chuck for drilling into wood, metal, and masonry.",
     specs: "18V Lithium-Ion, 0-1500 RPM, 2 Speed Transmission",
     accessories: "2x 2.0Ah Batteries, Rapid Charger, 10-piece Bit Set, Hard Case",
@@ -25,7 +25,7 @@ const INITIAL_TOOLS = [
     category: "Power Tools",
     location: "Northside Tool Library",
     availability: "Available",
-    image: "assets/images/diy-project.webp",
+    image: "assets/images/35.png",
     description: "Heavy-duty circular saw ideal for straight rip and cross cuts in dimensional lumber, plywood, and composite boards.",
     specs: "15 Amp Motor, 5800 RPM, 0-56 Degree Bevel Capacity",
     accessories: "24-Tooth Carbide Blade, Blade Wrench, Edge Guide",
@@ -39,7 +39,7 @@ const INITIAL_TOOLS = [
     category: "Power Tools",
     location: "Eastside Branch",
     availability: "Available",
-    image: "assets/images/woodworking.webp",
+    image: "assets/images/36.png",
     description: "Smooth finish orbital sander with variable speed control and dust collection bag for furniture finishing.",
     specs: "3.0 Amp Motor, 7,000 - 12,000 OPM, 5-inch Pad Size",
     accessories: "Dust Collector, Assorted Sandpaper Discs (80, 120, 220 grit)",
@@ -53,7 +53,7 @@ const INITIAL_TOOLS = [
     category: "Power Tools",
     location: "West End Hub",
     availability: "Reserved",
-    image: "assets/images/power-tools.webp",
+    image: "assets/images/37.png",
     description: "Precision jigsaw with 4 orbital action settings for curved cuts in wood, plastic, and sheet metal.",
     specs: "6.0 Amp Motor, 0-3100 SPM, Tool-less Blade Clamp",
     accessories: "Set of 5 T-shank blades, Anti-splinter insert, Carrying pouch",
@@ -67,7 +67,7 @@ const INITIAL_TOOLS = [
     category: "Power Tools",
     location: "Northside Tool Library",
     availability: "Available",
-    image: "assets/images/power-tools.webp",
+    image: "assets/images/38.png",
     description: "SDS-Plus rotary hammer drill for heavy concrete drilling, masonry chisels, and small demolition tasks.",
     specs: "8.0 Amp Motor, 1.1 Ft-Lbs Impact Energy, 3 Operation Modes",
     accessories: "Depth Gauge, Auxiliary Handle, Chisels Set",
@@ -81,7 +81,7 @@ const INITIAL_TOOLS = [
     category: "Outdoor",
     location: "Eastside Branch",
     availability: "Available",
-    image: "assets/images/tool-library.webp",
+    image: "assets/images/39.png",
     description: "Powerful compact electric pressure washer for cleaning decks, patios, driveways, siding, and vehicles.",
     specs: "2000 PSI Peak, 1.2 GPM, 20ft High-Pressure Hose",
     accessories: "4 Quick-Connect Spray Nozzles (0°, 15°, 25°, Soap), Foam Cannon",
@@ -95,7 +95,7 @@ const INITIAL_TOOLS = [
     category: "Gardening",
     location: "West End Hub",
     availability: "Available",
-    image: "assets/images/gardening-tools.webp",
+    image: "assets/images/40.png",
     description: "Dual-action 22-inch hedge trimmer for shaping thick bushes, hedges, and garden borders.",
     specs: "21.7cc 2-Stroke Gas Engine, 22-inch Double-Reciprocating Blade",
     accessories: "Blade Scabbard, Fuel Mixing Bottle, Spark Plug Wrench",
@@ -109,7 +109,7 @@ const INITIAL_TOOLS = [
     category: "Gardening",
     location: "Northside Tool Library",
     availability: "Available",
-    image: "assets/images/gardening-tools.webp",
+    image: "assets/images/41.png",
     description: "Walk-behind hollow tine manual core aerator to relieve lawn soil compaction and improve water absorption.",
     specs: "Heavy Steel Construction, 4 Core Tines, Foot Bar",
     accessories: "Tine cleaning rod",
@@ -123,7 +123,7 @@ const INITIAL_TOOLS = [
     category: "Gardening",
     location: "Eastside Branch",
     availability: "Checked Out",
-    image: "assets/images/gardening-tools.webp",
+    image: "assets/images/42.png",
     description: "Electric garden tiller for prepping vegetable garden beds and turning soil with ease.",
     specs: "13.5 Amp Motor, 16-inch Tilling Width, 8-inch Tilling Depth",
     accessories: "Heavy extension cord, Drag stake",
@@ -137,7 +137,7 @@ const INITIAL_TOOLS = [
     category: "Hand Tools",
     location: "Northside Tool Library",
     availability: "Available",
-    image: "assets/images/hand-tools.webp",
+    image: "assets/images/43.png",
     description: "Compact aluminum telescoping ladder extending up to 12.5 feet for indoor ceiling repairs and exterior gutter work.",
     specs: "330 lbs Duty Rating, Independent Locking Mechanism, Aircraft Aluminum",
     accessories: "Non-slip rubber feet, Safety lock indicators",
@@ -151,7 +151,7 @@ const INITIAL_TOOLS = [
     category: "Hand Tools",
     location: "West End Hub",
     availability: "Available",
-    image: "assets/images/hand-tools.webp",
+    image: "assets/images/8.png",
     description: "Precision ceramic and porcelain tile cutter with tungsten carbide scoring wheel for smooth straight cuts.",
     specs: "24-inch Max Cut Length, Heavy Steel Base, Dual Guide Rails",
     accessories: "Replacement Scoring Wheel, Measurement Ruler",
@@ -165,7 +165,7 @@ const INITIAL_TOOLS = [
     category: "Plumbing",
     location: "Eastside Branch",
     availability: "Available",
-    image: "assets/images/hand-tools.webp",
+    image: "assets/images/11.png",
     description: "Plumber ratchet pipe threader with dies for 1/2 inch to 1-1/4 inch steel galvanized pipes.",
     specs: "Heavy Cast Iron Ratchet Handle, NPT Dies Included",
     accessories: "1/2\", 3/4\", 1\", 1-1/4\" Dies, Carrying Case, Cutting Oil Bottle",
@@ -179,7 +179,7 @@ const INITIAL_TOOLS = [
     category: "Electrical",
     location: "Northside Tool Library",
     availability: "Available",
-    image: "assets/images/power-tools.webp",
+    image: "assets/images/12.png",
     description: "1500W heat gun for stripping paint, shrinking wire tubing, loosening rusted bolts, and bending plastic pipes.",
     specs: "1500 Watt, Temperature: 750°F / 1000°F",
     accessories: "4 Nozzle Deflectors, Paint Scraper Tool, Case",
@@ -193,7 +193,7 @@ const INITIAL_TOOLS = [
     category: "Hand Tools",
     location: "West End Hub",
     availability: "Available",
-    image: "assets/images/hand-tools.webp",
+    image: "assets/images/10.png",
     description: "Complete chrome vanadium socket set featuring 1/4\", 3/8\", and 1/2\" drive ratchets with SAE and Metric sockets.",
     specs: "150 Pieces, 72-Tooth Quick Release Ratchets, Blow-molded Case",
     accessories: "Spark Plug Sockets, Extension Bars, Hex Keys, Combination Wrenches",
@@ -207,7 +207,7 @@ const INITIAL_TOOLS = [
     category: "Woodworking",
     location: "Northside Tool Library",
     availability: "Available",
-    image: "assets/images/woodworking.webp",
+    image: "assets/images/9.png",
     description: "Sturdy portable clamping workbench with adjustable swivel pegs to hold irregular workpieces firmly.",
     specs: "450 lbs Capacity, Bamboo Table Top, Folds Flat for Transport",
     accessories: "4 Swivel Peg Clamps",
@@ -221,7 +221,7 @@ const INITIAL_TOOLS = [
     category: "Painting",
     location: "Eastside Branch",
     availability: "Available",
-    image: "assets/images/tool-library.webp",
+    image: "assets/images/14.png",
     description: "High volume low pressure electric paint sprayer for fences, furniture, walls, and cabinets.",
     specs: "600W Motor, 3 Spray Patterns (Horizontal, Vertical, Circular)",
     accessories: "1000ml Container, Viscosity Cup, Cleaning Brushes, 3 Nozzles",
@@ -235,7 +235,7 @@ const INITIAL_TOOLS = [
     category: "Power Tools",
     location: "Northside Tool Library",
     availability: "Available",
-    image: "assets/images/power-tools.webp",
+    image: "assets/images/6.png",
     description: "4.5 inch angle grinder for cutting metal, grinding welds, removing rust, and prepping surfaces.",
     specs: "7.5 Amp Motor, 11,000 RPM, 5/8\"-11 Spindle",
     accessories: "Grinding Guard, Cutting Guard, Side Handle, Spanner Wrench, 3 Discs",
@@ -249,7 +249,7 @@ const INITIAL_TOOLS = [
     category: "Outdoor",
     location: "West End Hub",
     availability: "Available",
-    image: "assets/images/workshop-community.webp",
+    image: "assets/images/15.png",
     description: "Comprehensive outdoor expedition tool kit containing camp axe, folding shovel, multi-tool, LED lantern, and tarp tensioners.",
     specs: "Forged Carbon Steel Axe, Tactical Folding Trench Shovel",
     accessories: "Sharpening Stone, Sheaths, LED Lantern, Water Resistant Bag",
@@ -262,11 +262,27 @@ const INITIAL_TOOLS = [
 // --- State Management Helpers ---
 function getStoredTools() {
   const data = localStorage.getItem('ctl_tools');
-  if (!data) {
-    localStorage.setItem('ctl_tools', JSON.stringify(INITIAL_TOOLS));
-    return INITIAL_TOOLS;
+  let tools = INITIAL_TOOLS;
+  if (data) {
+    try {
+      const parsed = JSON.parse(data);
+      if (Array.isArray(parsed) && parsed.length > 0) {
+        tools = parsed;
+      }
+    } catch (e) {
+      tools = INITIAL_TOOLS;
+    }
   }
-  return JSON.parse(data);
+  // Enforce image synchronization from INITIAL_TOOLS so images update dynamically
+  tools = tools.map(t => {
+    const initMatch = INITIAL_TOOLS.find(it => it.id === t.id);
+    if (initMatch) {
+      t.image = initMatch.image;
+    }
+    return t;
+  });
+  localStorage.setItem('ctl_tools', JSON.stringify(tools));
+  return tools;
 }
 
 function saveStoredTools(tools) {
@@ -315,7 +331,40 @@ document.addEventListener('DOMContentLoaded', () => {
   initHome2Sections();
   initFaqAccordion();
   initBackToTopButton();
+  initHeroRotatingTool();
 });
+
+function initHeroRotatingTool() {
+  const container = document.getElementById('hero-rotating-tool');
+  if (!container) return;
+
+  const toolsList = [
+    { name: 'SPANNER', icon: 'bi-wrench-adjustable' },
+    { name: 'SCREWDRIVER', icon: 'bi-screwdriver' },
+    { name: 'POWER DRILL', icon: 'bi-tools' },
+    { name: 'CIRCULAR SAW', icon: 'bi-disc' },
+    { name: 'WOOD HAMMER', icon: 'bi-hammer' }
+  ];
+
+  let currentIndex = 0;
+
+  setInterval(() => {
+    currentIndex = (currentIndex + 1) % toolsList.length;
+    const tool = toolsList[currentIndex];
+
+    container.classList.add('fade-out');
+
+    setTimeout(() => {
+      container.innerHTML = `<i class="bi ${tool.icon} animated-tool-icon"></i> ${tool.name}`;
+      container.classList.remove('fade-out');
+      container.classList.add('fade-in');
+    }, 250);
+
+    setTimeout(() => {
+      container.classList.remove('fade-in');
+    }, 500);
+  }, 2400);
+}
 
 function initTheme() {
   const savedTheme = localStorage.getItem('theme') || 'light';
@@ -377,6 +426,26 @@ function initNavbar() {
       mobileBtn.querySelector('i').className = isOpen ? 'bi bi-x-lg' : 'bi bi-list';
     });
   }
+
+  // Auto-highlight active navigation link in desktop & mobile menus
+  let currentFile = window.location.pathname.split('/').pop().toLowerCase() || 'index.html';
+  if (!currentFile || currentFile === '') currentFile = 'index.html';
+
+  const desktopLinks = document.querySelectorAll('.nav-links .nav-link');
+  desktopLinks.forEach(link => {
+    const href = link.getAttribute('href')?.toLowerCase();
+    if (href === currentFile) {
+      link.classList.add('active');
+    }
+  });
+
+  const mobileLinks = document.querySelectorAll('.mobile-menu-list .mobile-menu-link');
+  mobileLinks.forEach(link => {
+    const href = link.getAttribute('href')?.toLowerCase();
+    if (href === currentFile) {
+      link.classList.add('active');
+    }
+  });
 }
 
 // --- Public Contact Form Submission ---
@@ -737,7 +806,7 @@ const MAINT_STEPS_DATA = {
     percent: 100,
     desc: "Every power tool cord, casing, battery latch, and power switch undergoes multi-point insulation testing before returning to shelf storage.",
     checklist: ["Zero fraying on 120V power cords", "Safety trigger switch auto-release verified", "Battery terminal contacts clean & corrosion-free"],
-    image: "assets/images/hand-tools.webp",
+    image: "assets/images/20.png",
     badge: "100% Certified Safety Inspection"
   },
   "2": {
@@ -745,7 +814,7 @@ const MAINT_STEPS_DATA = {
     percent: 100,
     desc: "Drill bits, saw blades, and rototiller tines are treated in bio-degradable solvent baths to remove resin, sap, and soil debris.",
     checklist: ["100% Non-toxic bio-wash solution used", "All motor ventilation louvers vacuumed", "Disinfected handles & rubber grips"],
-    image: "assets/images/power-tools.webp",
+    image: "assets/images/21.png",
     badge: "Bio-Wash Disinfected & Sanitized"
   },
   "3": {
@@ -753,7 +822,7 @@ const MAINT_STEPS_DATA = {
     percent: 96,
     desc: "Circular saw blades, pruners, and mower blades are honed on diamond sharpening wheels to match factory cutting bevel angles.",
     checklist: ["Laser pitch alignment checked", "Blade guard spring tension verified", "Lubricated with food-grade machinery oil"],
-    image: "assets/images/woodworking.webp",
+    image: "assets/images/16.png",
     badge: "Diamond Precision Sharpened"
   },
   "4": {
@@ -761,7 +830,7 @@ const MAINT_STEPS_DATA = {
     percent: 98,
     desc: "Lithium-ion batteries undergo full discharge/charge cycle testing to guarantee member work runs at maximum rated Ah capacity.",
     checklist: ["Minimum 95%+ cell capacity retention", "Rapid charger thermal cutoff tested", "Safety case latches inspected"],
-    image: "assets/images/diy-project.webp",
+    image: "assets/images/17.png",
     badge: "98% Capacity Cell Calibrated"
   }
 };

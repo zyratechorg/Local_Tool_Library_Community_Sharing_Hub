@@ -84,19 +84,29 @@ html {
   color: var(--text-main);
   font-family: var(--font-body);
   line-height: 1.6;
+  width: 100%;
   max-width: 100%;
-  overflow-x: clip;
+  overflow-x: hidden;
 }
 
 body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  width: 100%;
   max-width: 100%;
+  overflow-x: hidden;
+  position: relative;
   background-color: var(--bg-primary);
   color: var(--text-main);
   transition: background-color var(--transition-normal), color var(--transition-normal);
   padding-top: 72px;
+}
+
+main {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 body.auth-page-body {
@@ -261,12 +271,12 @@ p {
 
 /* --- Header & Fixed Navbar --- */
 .header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  width: 100%;
-  z-index: 1000;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  z-index: 1000 !important;
   background-color: var(--bg-surface);
   border-bottom: 1.5px solid var(--border-color);
   transition: background-color var(--transition-normal), border-color var(--transition-normal);
@@ -277,6 +287,7 @@ p {
   align-items: center;
   justify-content: space-between;
   height: 72px;
+  padding-inline: 16px;
 }
 
 .logo {
@@ -396,13 +407,34 @@ p {
 }
 
 .mobile-menu-link {
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   font-weight: 700;
-  padding-block: 8px;
+  padding: 12px 16px;
   border-bottom: 1px solid var(--border-subtle);
   display: flex;
   align-items: center;
   justify-content: space-between;
+  color: var(--text-main);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+}
+
+.mobile-menu-link:hover,
+.mobile-menu-link.active {
+  color: var(--brand-green);
+  background-color: var(--brand-green-light);
+  border-bottom-color: transparent;
+  padding-inline-start: 20px;
+}
+
+.mobile-menu-link i {
+  transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.mobile-menu-link.active i,
+.mobile-menu-link:hover i {
+  color: var(--brand-green);
+  transform: translateX(4px);
 }
 
 .mobile-drawer-controls {
@@ -452,20 +484,195 @@ p {
   flex-direction: column;
   align-items: flex-start;
   gap: 20px;
+  position: relative;
+}
+
+/* Floating Tool Animations in Background */
+.floating-tools-bg {
+  position: absolute;
+  inset: -30px;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.floating-icon {
+  position: absolute;
+  font-size: 2rem;
+  opacity: 0.14;
+  color: var(--brand-green);
+}
+
+[data-theme="dark"] .floating-icon {
+  opacity: 0.22;
+  color: var(--brand-green-light);
+}
+
+.icon-spanner {
+  top: 0%;
+  right: 10%;
+  animation: floatSpanner 6s ease-in-out infinite alternate;
+}
+
+.icon-driver {
+  bottom: 20%;
+  left: -2%;
+  animation: floatDriver 7s ease-in-out infinite alternate;
+}
+
+.icon-gear {
+  top: 50%;
+  right: 2%;
+  font-size: 2.4rem;
+  animation: spinGear 14s linear infinite;
+}
+
+.icon-hammer {
+  top: 12%;
+  left: -4%;
+  animation: floatHammer 8s ease-in-out infinite alternate;
+}
+
+@keyframes floatSpanner {
+  0% { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(-16px) rotate(22deg); }
+}
+
+@keyframes floatDriver {
+  0% { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(14px) rotate(-25deg); }
+}
+
+@keyframes spinGear {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes floatHammer {
+  0% { transform: translateY(0) scale(1); }
+  100% { transform: translateY(-12px) scale(1.08); }
 }
 
 .hero-title {
   color: var(--text-main);
-  line-height: 1.15;
+  line-height: 1.25;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  position: relative;
+  z-index: 1;
 }
 
-.hero-title span {
+/* Rotating Tool Pill inside Headline */
+.rotating-tool-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, rgba(40, 89, 67, 0.12) 0%, rgba(201, 107, 75, 0.14) 100%);
+  color: var(--brand-green);
+  padding: 4px 16px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid rgba(40, 89, 67, 0.35);
+  box-shadow: 0 4px 12px rgba(40, 89, 67, 0.08);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  vertical-align: middle;
+  font-size: 0.82em;
+}
+
+[data-theme="dark"] .rotating-tool-pill {
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.18) 0%, rgba(251, 146, 60, 0.18) 100%);
+  color: #4ade80;
+  border-color: rgba(45, 212, 191, 0.45);
+}
+
+.rotating-tool-pill.fade-out {
+  opacity: 0;
+  transform: translateY(-8px) scale(0.95);
+}
+
+.rotating-tool-pill.fade-in {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.animated-tool-icon {
+  animation: toolPulse 2s infinite ease-in-out;
+  color: var(--brand-clay);
+}
+
+@keyframes toolPulse {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.2) rotate(12deg); }
+}
+
+.gradient-headline {
+  background: linear-gradient(135deg, var(--brand-green) 0%, #16a34a 50%, var(--brand-clay) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+[data-theme="dark"] .gradient-headline {
+  background: linear-gradient(135deg, #2dd4bf 0%, #4ade80 50%, #fb923c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Quick Tools Chips Ticker Bar */
+.hero-quick-tools-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+
+.quick-tools-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.quick-tool-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-color);
+  color: var(--text-main);
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.25s ease;
+}
+
+.quick-tool-chip:hover {
+  transform: translateY(-3px);
+  border-color: var(--brand-green);
+  box-shadow: 0 6px 16px rgba(40, 89, 67, 0.15);
   color: var(--brand-green);
 }
+
+.quick-tool-chip i {
+  font-size: 1rem;
+  color: var(--brand-clay);
+  transition: transform 0.3s ease;
+}
+
+.quick-tool-chip:hover .spin-hover { transform: rotate(45deg); }
+.quick-tool-chip:hover .tilt-hover { transform: rotate(-30deg) scale(1.1); }
+.quick-tool-chip:hover .pulse-hover { transform: scale(1.25); }
+.quick-tool-chip:hover .rotate-hover { transform: rotate(180deg); }
 
 .hero-desc {
   font-size: 1.15rem;
   max-width: 520px;
+  position: relative;
+  z-index: 1;
 }
 
 .hero-actions,
@@ -1140,16 +1347,24 @@ p {
 }
 
 .tool-card-thumb {
-  height: 200px;
+  height: 210px;
   position: relative;
   overflow: hidden;
   background-color: var(--bg-tertiary);
+  border-top-left-radius: var(--radius-lg);
+  border-top-right-radius: var(--radius-lg);
 }
 
 .tool-card-thumb img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.tool-card:hover .tool-card-thumb img {
+  transform: scale(1.04);
 }
 
 .tool-card-body {
@@ -1555,12 +1770,20 @@ p {
 
 @media (max-width: 992px) {
   .header {
-    position: sticky;
+    position: fixed;
     top: 0;
     left: 0;
     right: 0;
     width: 100%;
     z-index: 1000;
+  }
+  .header .container {
+    width: 100%;
+    max-width: 100%;
+    padding-inline: 16px;
+  }
+  .navbar {
+    padding-inline: 16px;
   }
   .mobile-nav-drawer {
     top: 72px;
@@ -1576,7 +1799,7 @@ p {
 }
 
 @media (max-width: 640px) {
-  :root { --container-padding: 16px; }
+  :root { --container-padding: 20px; }
   .mobile-nav-drawer { display: flex; }
 
   /* Hero 2 CTA buttons & stats banner on mobile */
@@ -3094,19 +3317,61 @@ p {
 
 /* Background image assignments per page with translucent dark overlay for text readability */
 .hero-catalog {
-  background-image: linear-gradient(rgba(7, 19, 32, 0.78), rgba(7, 19, 32, 0.88)), url('../images/hand-tools.webp');
+  background-image: linear-gradient(rgba(7, 19, 32, 0.78), rgba(7, 19, 32, 0.88)), url('../images/3.png');
 }
 .hero-membership {
-  background-image: linear-gradient(rgba(7, 19, 32, 0.78), rgba(7, 19, 32, 0.88)), url('../images/diy-project.webp');
+  background-image: linear-gradient(rgba(7, 19, 32, 0.78), rgba(7, 19, 32, 0.88)), url('../images/4.png');
 }
 .hero-how-it-works {
-  background-image: linear-gradient(rgba(7, 19, 32, 0.78), rgba(7, 19, 32, 0.88)), url('../images/member-workshop.webp');
+  background-image: linear-gradient(rgba(7, 19, 32, 0.78), rgba(7, 19, 32, 0.88)), url('../images/5.png');
 }
 .hero-about {
-  background-image: linear-gradient(rgba(7, 19, 32, 0.78), rgba(7, 19, 32, 0.88)), url('../images/tool-library.webp');
+  background-image: linear-gradient(rgba(7, 19, 32, 0.78), rgba(7, 19, 32, 0.88)), url('../images/4.png');
 }
 .hero-contact {
-  background-image: linear-gradient(rgba(7, 19, 32, 0.78), rgba(7, 19, 32, 0.88)), url('../images/hero-community.webp');
+  background-image: linear-gradient(rgba(7, 19, 32, 0.78), rgba(7, 19, 32, 0.88)), url('../images/30.png');
+}
+
+/* Home 2 Hero Background Image & Glassmorphism Overlay */
+.home2-hero {
+  position: relative;
+  background-image: linear-gradient(rgba(7, 19, 32, 0.75), rgba(7, 19, 32, 0.86)), url('../images/home2-hero.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  padding-block: 90px 110px;
+  color: #ffffff;
+}
+
+.home2-hero .eyebrow {
+  background: rgba(45, 212, 191, 0.16);
+  color: #2dd4bf;
+  border: 1px solid rgba(45, 212, 191, 0.4);
+}
+
+.home2-hero h1 {
+  color: #ffffff;
+}
+
+.home2-hero h1 span {
+  color: #4ade80;
+}
+
+.home2-hero p {
+  color: rgba(241, 245, 249, 0.92);
+}
+
+.home2-hero .hero-stats-banner {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+  margin-top: 40px;
+}
+
+.home2-hero .hero-stat-label {
+  color: rgba(226, 232, 240, 0.85);
 }
 
 /* Subtle dot grid overlay */
@@ -3257,14 +3522,35 @@ p {
   .navbar,
   .header {
     height: 60px;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    z-index: 1000 !important;
+  }
+
+  .header .container {
+    width: 100%;
+    max-width: 100%;
+    padding-inline: 16px;
+  }
+
+  .navbar {
+    height: 60px;
+    padding-inline: 16px;
   }
 
   body {
     padding-top: 60px;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
   }
 
   .mobile-nav-drawer {
     top: 60px;
+    padding-inline: 20px;
   }
 }
 
