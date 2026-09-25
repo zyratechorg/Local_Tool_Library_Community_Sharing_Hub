@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Member Dashboard | TOOLHUB</title>
+  <meta name="description" content="Member portal for TOOLHUB to track active borrowings, due dates, reservations, and membership status.">
+  
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dashboard.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+  <div class="dashboard-layout">
+    <!-- DASHBOARD SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="bi bi-tools"></i></div>
+          <span style="font-size: 1.05rem;">TOOLHUB</span>
+        </a>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#overview" class="sidebar-link active"><i class="bi bi-grid-1x2"></i> Overview</a>
+        <a href="#browse" class="sidebar-link"><i class="bi bi-search"></i> Browse Tools</a>
+        <a href="#reservations" class="sidebar-link"><i class="bi bi-calendar-check"></i> My Reservations</a>
+        <a href="#borrowed" class="sidebar-link"><i class="bi bi-box-arrow-up-right"></i> Current Borrowings</a>
+        <a href="#history" class="sidebar-link"><i class="bi bi-clock-history"></i> Borrowing History</a>
+        <a href="#membership" class="sidebar-link"><i class="bi bi-card-checklist"></i> Membership</a>
+        <a href="#profile" class="sidebar-link"><i class="bi bi-person-gear"></i> Profile & Settings</a>
+        <a href="#help" class="sidebar-link"><i class="bi bi-question-circle"></i> Help & Support</a>
+        
+        <button onclick="confirmSignOut()" class="sidebar-link" style="background: none; border: none; width: 100%; cursor: pointer; text-align: start; color: var(--brand-clay); margin-top: auto;">
+          <i class="bi bi-box-arrow-right"></i> Sign Out
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div style="font-size: 0.8rem; color: var(--text-muted); background: var(--bg-surface-elevated); padding: 10px 14px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+          <strong style="color: var(--brand-green);">BUILDER MEMBER</strong><br>
+          Active until Dec 31, 2026
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="main-workspace">
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <div style="display: flex; align-items: center; gap: 16px;">
+          <button id="dash-mobile-hamburger" class="icon-btn mobile-toggle" aria-label="Toggle Sidebar">
+            <i class="bi bi-list"></i>
+          </button>
+          <h2 id="topbar-page-title" class="topbar-title">Member Overview</h2>
+        </div>
+
+        <div class="topbar-actions">
+          <!-- Global Search -->
+          <div class="dashboard-search-wrap">
+            <i class="bi bi-search dashboard-search-icon"></i>
+            <input type="text" id="dash-global-search" class="dashboard-search-input" placeholder="Search catalog & tools...">
+          </div>
+
+          <!-- Desktop Theme/RTL toggles -->
+          <button class="icon-btn theme-toggle-btn" title="Toggle Theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <button class="icon-btn rtl-toggle-btn" title="Toggle RTL">
+            <span>RTL</span>
+          </button>
+          
+
+          <!-- Notifications -->
+          <div class="notif-wrapper">
+            <button id="notif-btn" class="icon-btn" title="Notifications">
+              <i class="bi bi-bell"></i>
+              <span class="notif-badge">3</span>
+            </button>
+            <div id="notif-dropdown" class="notif-dropdown">
+              <div class="notif-header">
+                <span>Notifications</span>
+                <button id="mark-notif-read" style="background: none; border: none; font-size: 0.8rem; color: var(--brand-green); cursor: pointer; font-weight: 600;">Mark all as read</button>
+              </div>
+              <div class="notif-list">
+                <div class="notif-item unread">
+                  <i class="bi bi-exclamation-circle-fill" style="color: var(--brand-clay);"></i>
+                  <div>
+                    <strong>Cordless Drill due in 2 days</strong>
+                    <div style="font-size: 0.75rem; color: var(--text-muted);">Please return by September 28</div>
+                  </div>
+                </div>
+                <div class="notif-item unread">
+                  <i class="bi bi-calendar-event" style="color: var(--brand-green);"></i>
+                  <div>
+                    <strong>Circular Saw reservation starts soon</strong>
+                    <div style="font-size: 0.75rem; color: var(--text-muted);">Pickup scheduled for Sep 30</div>
+                  </div>
+                </div>
+                <div class="notif-item unread">
+                  <i class="bi bi-shield-check" style="color: var(--brand-green);"></i>
+                  <div>
+                    <strong>Membership Renews Oct 24</strong>
+                    <div style="font-size: 0.75rem; color: var(--text-muted);">Builder Plan ($12/mo)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Alex Morgan" class="user-avatar dash-topbar-avatar" title="Alex Morgan (Builder Member)">
+        </div>
+      </header>
+
+      <!-- DYNAMIC VIEWS CONTAINER -->
+      <div class="dashboard-content">
+
+        <!-- VIEW 1: OVERVIEW -->
+        <section id="view-overview" class="dash-view active">
+          <div>
+            <h1>GOOD AFTERNOON, ALEX.</h1>
+            <p>Here's what's happening with your borrowed tools and reservations.</p>
+          </div>
+
+          <!-- Alert Banner -->
+          <div class="alert-banner">
+            <div class="alert-info">
+              <i class="bi bi-exclamation-triangle-fill alert-icon"></i>
+              <div>
+                <strong style="font-size: 1.05rem; display: block; color: var(--brand-clay);">RETURN DUE SOON: Cordless Drill Kit 18V</strong>
+                <span style="font-size: 0.9rem; color: var(--text-main);">Due in 2 days. Please return the tool to Northside Tool Library by September 28.</span>
+              </div>
+            </div>
+            <a href="#borrowed" class="btn btn-clay btn-sm">View Borrowing</a>
+          </div>
+
+          <!-- KPI Grid -->
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span>Active Borrowings</span>
+                <div class="kpi-icon"><i class="bi bi-box-seam"></i></div>
+              </div>
+              <div class="kpi-val">3</div>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Max limit: 3 tools</span>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span>Upcoming Reservations</span>
+                <div class="kpi-icon"><i class="bi bi-calendar-event"></i></div>
+              </div>
+              <div id="kpi-res-count" class="kpi-val">2</div>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Confirmed holds</span>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span>Due This Week</span>
+                <div class="kpi-icon" style="background: var(--brand-clay-light); color: var(--brand-clay);"><i class="bi bi-clock-history"></i></div>
+              </div>
+              <div class="kpi-val" style="color: var(--brand-clay);">1</div>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Cordless Drill</span>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span>Total Tools Borrowed</span>
+                <div class="kpi-icon"><i class="bi bi-trophy"></i></div>
+              </div>
+              <div class="kpi-val">18</div>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Since Jan 2026</span>
+            </div>
+          </div>
+
+          <!-- Quick Lists -->
+          <div class="dash-2col-grid">
+            <!-- Borrowed Summary -->
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3 style="font-size: 1.1rem;"><i class="bi bi-box-arrow-up-right" style="color: var(--brand-green);"></i> Active Borrowings</h3>
+                <a href="#borrowed" style="font-size: 0.85rem; font-weight: 700; color: var(--brand-green);">View All</a>
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 12px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 12px; background: var(--bg-surface-elevated); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+                  <div>
+                    <strong>Cordless Drill Kit 18V</strong>
+                    <div style="font-size: 0.8rem; color: var(--text-muted);">Northside Library • Due Sep 28</div>
+                  </div>
+                  <span class="badge badge-reserved">Due Soon</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 12px; background: var(--bg-surface-elevated); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+                  <div>
+                    <strong>Random Orbital Sander</strong>
+                    <div style="font-size: 0.8rem; color: var(--text-muted);">Eastside Branch • Due Oct 02</div>
+                  </div>
+                  <span class="badge badge-available">Active</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Reservations Summary -->
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3 style="font-size: 1.1rem;"><i class="bi bi-calendar-check" style="color: var(--brand-green);"></i> Next Holds</h3>
+                <a href="#reservations" style="font-size: 0.85rem; font-weight: 700; color: var(--brand-green);">Manage Holds</a>
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 12px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 12px; background: var(--bg-surface-elevated); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+                  <div>
+                    <strong>Circular Saw 7-1/4"</strong>
+                    <div style="font-size: 0.8rem; color: var(--text-muted);">Sep 30 – Oct 02 • Northside</div>
+                  </div>
+                  <span class="badge badge-available">Confirmed</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 12px; background: var(--bg-surface-elevated); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+                  <div>
+                    <strong>Electric Pressure Washer</strong>
+                    <div style="font-size: 0.8rem; color: var(--text-muted);">Oct 06 – Oct 08 • Eastside</div>
+                  </div>
+                  <span class="badge badge-available">Confirmed</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 2: BROWSE TOOLS -->
+        <section id="view-browse" class="dash-view">
+          <div>
+            <h2>Browse Tool Collection</h2>
+            <p>Filter by category or location and reserve tools directly into your dashboard.</p>
+          </div>
+          <div id="dash-browse-grid" class="tools-grid">
+            <!-- Dynamic tool records -->
+          </div>
+        </section>
+
+        <!-- VIEW 3: MY RESERVATIONS -->
+        <section id="view-reservations" class="dash-view">
+          <div>
+            <h2>My Reservations</h2>
+            <p>View and manage your upcoming pickup reservations.</p>
+          </div>
+          <div id="reservations-list-container" class="dash-card">
+            <!-- Dynamic reservations table -->
+          </div>
+        </section>
+
+        <!-- VIEW 4: CURRENT BORROWINGS -->
+        <section id="view-borrowed" class="dash-view">
+          <div>
+            <h2>Current Borrowings</h2>
+            <p>Track return due dates, remaining days, and pickup branches.</p>
+          </div>
+          <div id="borrowed-cards-container" class="borrow-grid">
+            <!-- Dynamic borrowing cards -->
+          </div>
+        </section>
+
+        <!-- VIEW 5: BORROWING HISTORY -->
+        <section id="view-history" class="dash-view">
+          <div>
+            <h2>Borrowing History</h2>
+            <p>Archive of all previously returned equipment and project records.</p>
+          </div>
+          <div id="history-table-container" class="dash-card">
+            <!-- Dynamic historical table -->
+          </div>
+        </section>
+
+        <!-- VIEW 6: MEMBERSHIP -->
+        <section id="view-membership" class="dash-view">
+          <div>
+            <h2>Membership Status & Plan</h2>
+            <p>Manage your active plan, view borrowing limits, and renew.</p>
+          </div>
+
+          <div class="dash-2col-grid">
+            <div class="dash-card" style="border-color: var(--brand-green);">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                <div>
+                  <span class="badge badge-available">ACTIVE MEMBER</span>
+                  <h2 style="margin-block: 8px 4px;">BUILDER MEMBER PLAN</h2>
+                  <p style="color: var(--brand-clay); font-weight: 700;">$12.00 / month</p>
+                </div>
+                <div class="logo-icon" style="width: 48px; height: 48px; font-size: 1.5rem;"><i class="bi bi-award"></i></div>
+              </div>
+              <div style="font-size: 0.9rem; color: var(--text-muted); border-top: 1px solid var(--border-color); padding-top: 16px;">
+                <div>Next Renewal Date: <strong>October 24, 2026</strong></div>
+                <div>Payment Method: <strong>Demo Auto-Renewal</strong></div>
+              </div>
+              <div style="display: flex; gap: 12px; margin-top: 8px;">
+                <a href="membership.html" class="btn btn-secondary btn-sm" style="flex: 1;">Compare Plans</a>
+                <button class="btn btn-primary btn-sm" style="flex: 1;" onclick="showSuccessToast('Membership is active and in good standing.')">Manage Plan</button>
+              </div>
+            </div>
+
+            <div class="dash-card">
+              <h3>Active Borrowing Utilization</h3>
+              <p style="font-size: 0.9rem;">You are currently using <strong>2 out of 3</strong> permitted active tool borrowings on your Builder plan.</p>
+              
+              <div style="margin-block: 16px;">
+                <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 0.9rem; margin-bottom: 6px;">
+                  <span>Active Tools</span>
+                  <span>2 / 3 Tools</span>
+                </div>
+                <div class="progress-bar-container">
+                  <div class="progress-bar-fill" style="width: 66.6%;"></div>
+                </div>
+              </div>
+
+              <div style="font-size: 0.85rem; color: var(--text-muted); background: var(--bg-surface-elevated); padding: 12px; border-radius: var(--radius-md);">
+                <i class="bi bi-info-circle-fill" style="color: var(--brand-green);"></i> Need to borrow up to 8 tools? Upgrade to the <strong>Maker Plan</strong> anytime!
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 7: PROFILE & SETTINGS -->
+        <section id="view-profile" class="dash-view">
+          <div>
+            <h2>Profile & Settings</h2>
+            <p>Update personal information and notification preferences.</p>
+          </div>
+
+          <div class="dash-card" style="max-width: 680px;">
+            <form id="profile-form">
+              <h3 style="margin-bottom: 16px;">Personal Information</h3>
+              <div class="dash-2col-grid" style="margin-bottom: 16px;">
+                <div class="form-group">
+                  <label class="form-label">First Name</label>
+                  <input type="text" class="form-control" value="Alex" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Last Name</label>
+                  <input type="text" class="form-control" value="Morgan" required>
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 16px;">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" value="member@example.com" required>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 16px;">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" value="(555) 234-5678" required>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 24px;">
+                <label class="form-label">Preferred Branch Location</label>
+                <select class="form-control">
+                  <option value="Northside Tool Library" selected>Northside Tool Library</option>
+                  <option value="Eastside Branch">Eastside Branch</option>
+                  <option value="West End Hub">West End Hub</option>
+                </select>
+              </div>
+
+              <h3 style="margin-bottom: 16px; padding-top: 16px; border-top: 1px solid var(--border-color);">Notification Preferences</h3>
+              <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;">
+                <label style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem; cursor: pointer;">
+                  <input type="checkbox" checked style="accent-color: var(--brand-green);"> Return due-date reminders (Email & Push)
+                </label>
+                <label style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem; cursor: pointer;">
+                  <input type="checkbox" checked style="accent-color: var(--brand-green);"> Reservation confirmation notices
+                </label>
+                <label style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem; cursor: pointer;">
+                  <input type="checkbox" checked style="accent-color: var(--brand-green);"> Monthly community workshop newsletter
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Save Changes</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- VIEW 8: HELP & SUPPORT -->
+        <section id="view-help" class="dash-view">
+          <div>
+            <h2>Help & Community Support</h2>
+            <p>Frequently asked questions and direct contact with library staff.</p>
+          </div>
+
+          <div class="dash-2col-grid">
+            <!-- FAQ List -->
+            <div class="dash-card">
+              <h3>Frequently Asked Questions</h3>
+              
+              <div style="display: flex; flex-direction: column; gap: 16px;">
+                <div>
+                  <strong>Q: How long can I borrow a tool?</strong>
+                  <p style="font-size: 0.85rem; margin-top: 4px;">Standard borrowing is 3 to 7 days depending on your membership tier and tool category.</p>
+                </div>
+                <div>
+                  <strong>Q: What happens if I return a tool late?</strong>
+                  <p style="font-size: 0.85rem; margin-top: 4px;">Late tools incur a $2/day community grace fee to encourage timely returns for queued members.</p>
+                </div>
+                <div>
+                  <strong>Q: What if a tool gets damaged?</strong>
+                  <p style="font-size: 0.85rem; margin-top: 4px;">Notify library volunteers immediately upon return. Normal wear and tear is fully covered.</p>
+                </div>
+                <div>
+                  <strong>Q: Can I cancel a reservation?</strong>
+                  <p style="font-size: 0.85rem; margin-top: 4px;">Yes! You can cancel anytime before pickup from your My Reservations screen.</p>
+                </div>
+                <div>
+                  <strong>Q: How do I change my membership tier?</strong>
+                  <p style="font-size: 0.85rem; margin-top: 4px;">Visit the Membership screen in your dashboard to switch between Community, Builder, and Maker plans.</p>
+                </div>
+                <div>
+                  <strong>Q: Where do I pick up tools?</strong>
+                  <p style="font-size: 0.85rem; margin-top: 4px;">Tools are available at your selected branch desk (Northside, Eastside, or West End Hub).</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Support Contact Form -->
+            <div class="dash-card">
+              <h3>Contact TOOLHUB Team</h3>
+              <form id="support-contact-form">
+                <div class="form-group" style="margin-bottom: 12px;">
+                  <label class="form-label">Your Name</label>
+                  <input type="text" class="form-control" value="Alex Morgan" required>
+                </div>
+                <div class="form-group" style="margin-bottom: 12px;">
+                  <label class="form-label">Email Address</label>
+                  <input type="email" class="form-control" value="member@example.com" required>
+                </div>
+                <div class="form-group" style="margin-bottom: 12px;">
+                  <label class="form-label">Subject</label>
+                  <input type="text" class="form-control" placeholder="Tool assistance, event question..." required>
+                </div>
+                <div class="form-group" style="margin-bottom: 16px;">
+                  <label class="form-label">Message</label>
+                  <textarea class="form-control" rows="4" placeholder="How can we help your project?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- SHARED MODALS FOR DASHBOARD -->
+  <div id="tool-detail-modal" class="modal-overlay">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 style="margin: 0;">Tool Details</h3>
+        <button class="modal-close"><i class="bi bi-x-lg"></i></button>
+      </div>
+      <div class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="reserve-tool-modal" class="modal-overlay">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 style="margin: 0;">Reserve Equipment</h3>
+        <button class="modal-close"><i class="bi bi-x-lg"></i></button>
+      </div>
+      <div class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

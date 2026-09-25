@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | TOOLHUB</title>
+  <meta name="description" content="Sign up for a TOOLHUB membership to gain instant access to thousands of community tools, workshops, and DIY equipment.">
+  
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body class="auth-page-body">
+
+  <!-- TOP-RIGHT CONTROLS (THEME & RTL) -->
+  <div class="auth-top-controls">
+    <button class="icon-btn theme-toggle-btn" title="Toggle Theme">
+      <i class="bi bi-moon-stars-fill"></i>
+    </button>
+    <button class="icon-btn rtl-toggle-btn" title="Toggle RTL Layout">
+      <span>RTL</span>
+    </button>
+  </div>
+
+  <!-- AUTH MAIN WORKSPACE -->
+  <main class="auth-page-wrapper">
+    <div class="auth-card-container">
+      <div class="auth-card-header">
+        <a href="index.html" class="auth-logo">
+          <div class="auth-logo-icon"><i class="bi bi-tools"></i></div>
+          <span>TOOLHUB</span>
+        </a>
+        <h2>CREATE YOUR ACCOUNT</h2>
+        <p>Start your 14-day free trial • No credit card required</p>
+      </div>
+
+      <form id="signup-form" onsubmit="handleSignup(event)">
+        <!-- First Name & Last Name -->
+        <div class="form-row-2col" style="margin-bottom: 16px;">
+          <div class="form-group">
+            <label class="form-label" style="font-weight: 600; font-size: 0.88rem; color: var(--text-main); display: block; margin-bottom: 6px;">First Name</label>
+            <input type="text" id="signup-firstname" class="form-control" placeholder="Sarah" required style="width: 100%; padding: 10px 14px; border-radius: var(--radius-md); border: 1.5px solid var(--border-color); background: var(--bg-surface-elevated); color: var(--text-main);">
+          </div>
+          <div class="form-group">
+            <label class="form-label" style="font-weight: 600; font-size: 0.88rem; color: var(--text-main); display: block; margin-bottom: 6px;">Last Name</label>
+            <input type="text" id="signup-lastname" class="form-control" placeholder="Jenkins" required style="width: 100%; padding: 10px 14px; border-radius: var(--radius-md); border: 1.5px solid var(--border-color); background: var(--bg-surface-elevated); color: var(--text-main);">
+          </div>
+        </div>
+
+        <!-- Work Email -->
+        <div class="form-group" style="margin-bottom: 16px;">
+          <label class="form-label" style="font-weight: 600; font-size: 0.88rem; color: var(--text-main); display: block; margin-bottom: 6px;">Work Email</label>
+          <input type="email" id="signup-email" class="form-control" placeholder="sarah@boutiquestore.com" required style="width: 100%; padding: 10px 14px; border-radius: var(--radius-md); border: 1.5px solid var(--border-color); background: var(--bg-surface-elevated); color: var(--text-main);">
+        </div>
+
+        <!-- Password -->
+        <div class="form-group" style="margin-bottom: 16px;">
+          <label class="form-label" style="font-weight: 600; font-size: 0.88rem; color: var(--text-main); display: block; margin-bottom: 6px;">Password</label>
+          <div class="password-input-wrap">
+            <input type="password" id="signup-password" class="form-control" placeholder="At least 8 characters" required style="width: 100%; padding: 10px 14px; border-radius: var(--radius-md); border: 1.5px solid var(--border-color); background: var(--bg-surface-elevated); color: var(--text-main);">
+            <button type="button" class="pwd-toggle-btn" onclick="togglePasswordVisibility('signup-password', this)" title="Toggle Password Visibility">
+              <i class="bi bi-eye"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="form-group" style="margin-bottom: 18px;">
+          <label class="form-label" style="font-weight: 600; font-size: 0.88rem; color: var(--text-main); display: block; margin-bottom: 6px;">Confirm Password</label>
+          <div class="password-input-wrap">
+            <input type="password" id="signup-confirm-password" class="form-control" placeholder="Re-enter your password" required style="width: 100%; padding: 10px 14px; border-radius: var(--radius-md); border: 1.5px solid var(--border-color); background: var(--bg-surface-elevated); color: var(--text-main);">
+            <button type="button" class="pwd-toggle-btn" onclick="togglePasswordVisibility('signup-confirm-password', this)" title="Toggle Confirm Password Visibility">
+              <i class="bi bi-eye"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Terms Agreement Checkbox -->
+        <div style="margin-bottom: 22px; font-size: 0.85rem; color: var(--text-muted);">
+          <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: var(--text-main);">
+            <input type="checkbox" required style="accent-color: var(--brand-green); width: 16px; height: 16px;"> 
+            <span>I agree to <a href="#" style="color: var(--brand-green); font-weight: 600; text-decoration: underline;">Terms</a> & <a href="#" style="color: var(--brand-green); font-weight: 600; text-decoration: underline;">Privacy Policy</a></span>
+          </label>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="btn-auth-submit">
+          CREATE ACCOUNT &rarr;
+        </button>
+      </form>
+
+      <!-- Divider -->
+      <div class="auth-divider">OR CONTINUE WITH</div>
+
+      <!-- Social Logins -->
+      <div class="social-auth-grid">
+        <button type="button" class="btn-social-auth" onclick="handleSocialAuth('Google')">
+          <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.26v3.15C3.25 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.26C.46 8.17 0 9.99 0 12s.46 3.83 1.26 5.42l4.02-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.25 2.7 1.26 6.58l4.02 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/></svg>
+          Google
+        </button>
+        <button type="button" class="btn-social-auth" onclick="handleSocialAuth('Apple')">
+          <i class="bi bi-apple" style="font-size: 1.15rem;"></i>
+          Apple
+        </button>
+      </div>
+
+      <!-- Card Footer Link -->
+      <div class="auth-card-footer">
+        Already have an account? <a href="login.html">Sign in instead &rarr;</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    function togglePasswordVisibility(inputId, btn) {
+      const input = document.getElementById(inputId);
+      const icon = btn.querySelector('i');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.className = 'bi bi-eye-slash';
+      } else {
+        input.type = 'password';
+        icon.className = 'bi bi-eye';
+      }
+    }
+
+    function handleSignup(event) {
+      event.preventDefault();
+      const pwd = document.getElementById('signup-password').value;
+      const confirmPwd = document.getElementById('signup-confirm-password').value;
+      if (pwd !== confirmPwd) {
+        alert('Passwords do not match. Please verify your password entry.');
+        return;
+      }
+      alert('Account created successfully! Welcome to TOOLHUB.');
+      window.location.href = 'dashboard.html';
+    }
+
+    function handleSocialAuth(provider) {
+      alert(`Connecting to ${provider} authentication...`);
+      window.location.href = 'dashboard.html';
+    }
+  </script>
+</body>
+</html>

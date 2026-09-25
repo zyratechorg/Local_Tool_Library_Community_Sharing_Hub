@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | TOOLHUB</title>
+  <meta name="description" content="Learn about TOOLHUB's mission, community workshop values, volunteer team, and environmental impact.">
+  
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="bi bi-tools"></i></div>
+          <span>TOOLHUB</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="home2.html" class="nav-link">Home 2</a></li>
+          <li><a href="about.html" class="nav-link active">About</a></li>
+          <li><a href="catalog.html" class="nav-link">Catalog</a></li>
+          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="membership.html" class="nav-link">Membership</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn theme-toggle-btn" title="Toggle Light/Dark Theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <button class="icon-btn rtl-toggle-btn" title="Toggle RTL Layout">
+            <span>RTL</span>
+          </button>
+          <a href="dashboard.html" class="icon-btn" title="Dashboard">
+            <i class="bi bi-grid-fill"></i>
+          </a>
+          <a href="login.html" class="btn btn-primary btn-sm"><i class="bi bi-box-arrow-in-right"></i> Log In</a>
+
+          <button class="icon-btn mobile-toggle" aria-label="Open Menu">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-nav-drawer">
+    <ul class="mobile-menu-list">
+      <li><a href="index.html" class="mobile-menu-link">Home <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="home2.html" class="mobile-menu-link">Home 2 <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="about.html" class="mobile-menu-link">About Us <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="catalog.html" class="mobile-menu-link">Catalog <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="how-it-works.html" class="mobile-menu-link">How It Works <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="membership.html" class="mobile-menu-link">Membership <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="contact.html" class="mobile-menu-link">Contact Us <i class="bi bi-chevron-right"></i></a></li>
+    </ul>
+    <div class="mobile-drawer-controls">
+      <div class="mobile-toggles-row">
+        <button class="icon-btn theme-toggle-btn" title="Toggle Light/Dark Theme">
+          <i class="bi bi-moon-stars-fill"></i>
+        </button>
+        <button class="icon-btn rtl-toggle-btn" title="Toggle RTL Layout">
+          <span>RTL</span>
+        </button>
+        <a href="dashboard.html" class="icon-btn" title="Dashboard">
+          <i class="bi bi-grid-fill"></i>
+        </a>
+      </div>
+      <a href="login.html" class="btn btn-primary" style="width: 100%;"><i class="bi bi-box-arrow-in-right"></i> Log In</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="inner-page-hero hero-about">
+      <div class="inner-hero-content">
+        <div class="eyebrow">Our Story &amp; Mission</div>
+        <h1>Borrow More. Buy Less. Build Together.</h1>
+        <p>Founded in 2021, TOOLHUB is a non-profit community sharing hub dedicated to making equipment accessible, reducing environmental waste, and teaching practical hands-on skills.</p>
+      </div>
+    </section>
+
+    <!-- CORE VALUES (WHAT DRIVES US) -->
+    <section class="section-spacing container">
+      <div class="section-header">
+        <div class="eyebrow">What Drives Us</div>
+        <h2>OUR CORE VALUES & MISSION PILLARS</h2>
+        <p style="margin-top: 6px;">The foundational principles guiding how we manage inventory, train volunteers, and serve local neighborhoods.</p>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-card-top">
+            <div class="value-icon-box">
+              <i class="bi bi-recycle"></i>
+            </div>
+            <span class="badge badge-available">Pillar 01</span>
+          </div>
+          <h3>Environmental Stewardship</h3>
+          <p>By sharing tools across hundreds of households, we dramatically reduce manufacturing demand, raw material extraction, and landfill waste.</p>
+          <div class="value-footer">
+            <i class="bi bi-tree-fill"></i> 100% Circular Utility
+          </div>
+        </div>
+
+        <div class="value-card clay">
+          <div class="value-card-top">
+            <div class="value-icon-box">
+              <i class="bi bi-people-fill"></i>
+            </div>
+            <span class="badge" style="background-color: #FDF3E7; color: var(--brand-clay); font-weight: 700;">Pillar 02</span>
+          </div>
+          <h3>Community Ownership</h3>
+          <p>Our library is managed by neighbors for neighbors. Members directly influence inventory purchasing, workshop themes, and operating hours.</p>
+          <div class="value-footer">
+            <i class="bi bi-heart-fill"></i> Neighbor-Led Network
+          </div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-card-top">
+            <div class="value-icon-box">
+              <i class="bi bi-shield-check"></i>
+            </div>
+            <span class="badge badge-available">Pillar 03</span>
+          </div>
+          <h3>Safety & Equipment Care</h3>
+          <p>Every tool undergoes multi-point inspection, bio-wash sanitization, and battery calibration by qualified technicians before checkout.</p>
+          <div class="value-footer">
+            <i class="bi bi-check-circle-fill"></i> 4-Step Certified Lab
+          </div>
+        </div>
+
+        <div class="value-card clay">
+          <div class="value-card-top">
+            <div class="value-icon-box">
+              <i class="bi bi-mortarboard-fill"></i>
+            </div>
+            <span class="badge" style="background-color: #FDF3E7; color: var(--brand-clay); font-weight: 700;">Pillar 04</span>
+          </div>
+          <h3>Skill Sharing & Education</h3>
+          <p>We host weekly hands-on workshops teaching woodworking, plumbing repairs, garden prep, and tool safety for all experience levels.</p>
+          <div class="value-footer">
+            <i class="bi bi-lightbulb-fill"></i> Free Weekly Classes
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPANY EVOLUTION & GROWTH STORY (WHEN IT STARTED & HOW IT'S GOING) -->
+    <section class="section-spacing container">
+      <div class="section-header">
+        <div class="eyebrow">Our Growth Journey</div>
+        <h2>HOW IT STARTED VS. HOW IT’S GOING</h2>
+        <p style="margin-top: 6px;">From a single neighborhood garage shelf in 2021 to a city-wide 3-branch sharing network today.</p>
+      </div>
+
+      <div class="history-timeline-grid">
+        <div class="history-card">
+          <div class="history-card-top">
+            <span class="history-year-badge">2021</span>
+            <div class="history-pulse-node"></div>
+          </div>
+          <h3>The Garage Prototype</h3>
+          <p>Founded by David Chen after gathering 45 idle power tools from local neighbors on a shared wooden shelf in Northside.</p>
+          <div class="history-stat-tag">
+            <i class="bi bi-geo-alt"></i> 1 Garage • 45 Tools
+          </div>
+        </div>
+
+        <div class="history-card">
+          <div class="history-card-top">
+            <span class="history-year-badge">2023</span>
+            <div class="history-pulse-node"></div>
+          </div>
+          <h3>First Branch & Non-Profit Status</h3>
+          <p>Incorporated as a 501(c)(3) non-profit, opened our first 2,400 sq.ft. workshop hub, and launched weekend Repair Cafés.</p>
+          <div class="history-stat-tag">
+            <i class="bi bi-building"></i> 1 Main Hub • 450 Tools
+          </div>
+        </div>
+
+        <div class="history-card">
+          <div class="history-card-top">
+            <span class="history-year-badge">2025</span>
+            <div class="history-pulse-node"></div>
+          </div>
+          <h3>3 Regional Hubs & Digital Hold</h3>
+          <p>Expanded to Eastside & West End branches. Built our online reservation system allowing 1-click digital checkout holds.</p>
+          <div class="history-stat-tag">
+            <i class="bi bi-laptop"></i> 3 Branches • 1,200+ Members
+          </div>
+        </div>
+
+        <div class="history-card current">
+          <div class="history-card-top">
+            <span class="history-year-badge">2026 Today</span>
+            <div class="history-pulse-node"></div>
+          </div>
+          <h3>How It’s Going Now</h3>
+          <p>Over 8,400+ completed borrows, 3.4 tons of landfill waste saved, 4-step safety calibration lab, and expanding daily!</p>
+          <div class="history-stat-tag">
+            <i class="bi bi-trophy"></i> 8,400+ Borrows • 3.4T Waste Saved
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMUNITY IMPACT METRICS (MEASURABLE RESULTS) -->
+    <section class="workflow-section section-spacing">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Measurable Results</div>
+          <h2>OUR COMMUNITY IMPACT SINCE 2021</h2>
+          <p style="margin-top: 6px;">Real metrics driving circular economy savings, waste reduction, and local community empowerment.</p>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="timeline-item">
+            <div class="timeline-item-top">
+              <div class="timeline-icon-box">
+                <i class="bi bi-recycle"></i>
+              </div>
+              <span class="badge badge-available">-42% Waste</span>
+            </div>
+            <div class="timeline-num">3.4T</div>
+            <h3>Electronic & Metal Waste Saved</h3>
+            <p>Diverted tons of redundant machinery and tools from entering local landfills.</p>
+            <div class="timeline-progress-bar">
+              <div class="timeline-progress-fill" style="width: 88%;"></div>
+            </div>
+          </div>
+
+          <div class="timeline-item clay">
+            <div class="timeline-item-top">
+              <div class="timeline-icon-box">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <span class="badge" style="background-color: #FDF3E7; color: var(--brand-clay); font-weight: 700;">+24% YoY</span>
+            </div>
+            <div class="timeline-num">1,200+</div>
+            <h3>Active Members Served</h3>
+            <p>Empowering homeowners, renters, gardeners, and local non-profits across 3 branch hubs.</p>
+            <div class="timeline-progress-bar">
+              <div class="timeline-progress-fill" style="width: 94%;"></div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-item-top">
+              <div class="timeline-icon-box">
+                <i class="bi bi-tools"></i>
+              </div>
+              <span class="badge badge-available">Active Loans</span>
+            </div>
+            <div class="timeline-num">8,400+</div>
+            <h3>Tool Borrows Completed</h3>
+            <p>From simple drill driver sets to full kitchen renovation table saws and tile cutters.</p>
+            <div class="timeline-progress-bar">
+              <div class="timeline-progress-fill" style="width: 96%;"></div>
+            </div>
+          </div>
+
+          <div class="timeline-item clay">
+            <div class="timeline-item-top">
+              <div class="timeline-icon-box">
+                <i class="bi bi-clock-history"></i>
+              </div>
+              <span class="badge" style="background-color: #FDF3E7; color: var(--brand-clay); font-weight: 700;">Top Rated</span>
+            </div>
+            <div class="timeline-num">98.4%</div>
+            <h3>On-Time Return Rate</h3>
+            <p>Our strong community trust ensures tools return promptly for the next neighbor.</p>
+            <div class="timeline-progress-bar">
+              <div class="timeline-progress-fill" style="width: 98%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP & VOLUNTEERS (MEET THE TEAM) -->
+    <section class="section-spacing container">
+      <div class="section-header">
+        <div class="eyebrow">Meet The Team</div>
+        <h2>WORKSHOP MANAGERS & COMMUNITY LEADS</h2>
+        <p style="margin-top: 6px;">Passionate craftsmen, technicians, and community coordinators keeping our tool library running smoothly.</p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar-box">
+            <img src="assets/images/diy-project.webp" alt="David Chen" class="team-avatar-img">
+            <span class="team-badge-tag">Northside Hub</span>
+          </div>
+          <div class="team-body">
+            <h3>David Chen</h3>
+            <div class="team-role">Founder & Master Woodworker</div>
+            <p class="team-bio">David launched TOOLHUB in 2021 after realizing neighbors owned dozens of duplicate power tools sitting idle 95% of the year.</p>
+            <div class="team-pills">
+              <span class="team-pill">15+ Yrs Carpentry</span>
+              <span class="team-pill">Stationary Saws</span>
+            </div>
+            <button class="team-contact-btn" onclick="showSuccessToast('Message sent to David Chen! Our team will respond shortly.')">
+              <i class="bi bi-envelope-fill"></i> Contact David
+            </button>
+          </div>
+        </div>
+
+        <div class="team-card clay">
+          <div class="team-avatar-box">
+            <img src="assets/images/member-workshop.webp" alt="Samantha Wright" class="team-avatar-img">
+            <span class="team-badge-tag">Eastside Hub</span>
+          </div>
+          <div class="team-body">
+            <h3>Samantha Wright</h3>
+            <div class="team-role">Head of Maintenance Lab</div>
+            <p class="team-bio">Samantha leads our 4-Step Maintenance & Disinfection Lab, ensuring 100% multi-point electrical ground testing before checkout.</p>
+            <div class="team-pills">
+              <span class="team-pill">Electrical Testing</span>
+              <span class="team-pill">HVLP Systems</span>
+            </div>
+            <button class="team-contact-btn" onclick="showSuccessToast('Message sent to Samantha Wright! Our team will respond shortly.')">
+              <i class="bi bi-envelope-fill"></i> Contact Samantha
+            </button>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-avatar-box">
+            <img src="assets/images/workshop-community.webp" alt="Carlos Ruiz" class="team-avatar-img">
+            <span class="team-badge-tag">West End Station</span>
+          </div>
+          <div class="team-body">
+            <h3>Carlos Ruiz</h3>
+            <div class="team-role">Community Workshop Lead</div>
+            <p class="team-bio">Carlos coordinates weekend Repair Cafés, beginner tool safety classes, and local community garden equipment kits.</p>
+            <div class="team-pills">
+              <span class="team-pill">Skill Workshops</span>
+              <span class="team-pill">Event Director</span>
+            </div>
+            <button class="team-contact-btn" onclick="showSuccessToast('Message sent to Carlos Ruiz! Our team will respond shortly.')">
+              <i class="bi bi-envelope-fill"></i> Contact Carlos
+            </button>
+          </div>
+        </div>
+
+        <div class="team-card clay">
+          <div class="team-avatar-box">
+            <img src="assets/images/woodworking.webp" alt="Elena Rostova" class="team-avatar-img">
+            <span class="team-badge-tag">All Hubs</span>
+          </div>
+          <div class="team-body">
+            <h3>Elena Rostova</h3>
+            <div class="team-role">Volunteer & Member Experience</div>
+            <p class="team-bio">Elena oversees volunteer scheduling, new member orientations, and community partner outreach across our 3 branches.</p>
+            <div class="team-pills">
+              <span class="team-pill">Member Onboarding</span>
+              <span class="team-pill">Community Ops</span>
+            </div>
+            <button class="team-contact-btn" onclick="showSuccessToast('Message sent to Elena Rostova! Our team will respond shortly.')">
+              <i class="bi bi-envelope-fill"></i> Contact Elena
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand Info -->
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon"><i class="bi bi-tools"></i></div>
+            <span>TOOLHUB</span>
+          </div>
+          <p class="footer-desc">
+            <strong>BORROW MORE. BUY LESS. BUILD TOGETHER.</strong><br>
+            A non-profit community tool sharing platform serving local neighborhoods with professional equipment, skills workshops, and sustainable living utility.
+          </p>
+          <div class="footer-status-badge">
+            <i class="bi bi-broadcast"></i> 3 Local Hubs Open Today
+          </div>
+          <div class="footer-social-row">
+            <a href="#" class="social-icon-btn" title="Follow on X (Twitter)" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-icon-btn" title="Follow on Instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon-btn" title="Follow on Facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-icon-btn" title="Follow on LinkedIn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-icon-btn" title="Watch on YouTube" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html" class="footer-link"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="home2.html" class="footer-link"><i class="bi bi-chevron-right"></i> Home 2</a></li>
+            <li><a href="catalog.html" class="footer-link"><i class="bi bi-chevron-right"></i> Tool Catalog</a></li>
+            <li><a href="membership.html" class="footer-link"><i class="bi bi-chevron-right"></i> Membership Plans</a></li>
+            <li><a href="how-it-works.html" class="footer-link"><i class="bi bi-chevron-right"></i> How It Works</a></li>
+            <li><a href="about.html" class="footer-link"><i class="bi bi-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html" class="footer-link"><i class="bi bi-chevron-right"></i> Contact & Locations</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Branch Locations -->
+        <div>
+          <h4 class="footer-col-title">Branch Locations</h4>
+          <div class="footer-branch-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div>
+              <strong>Northside Main Library</strong><br>
+              <span style="font-size: 0.82rem;">142 Workshop Way • Mon-Sat 8-6</span>
+            </div>
+          </div>
+          <div class="footer-branch-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div>
+              <strong>Eastside Workshop Hub</strong><br>
+              <span style="font-size: 0.82rem;">88 Maker Alley • Tue-Sun 9-7</span>
+            </div>
+          </div>
+          <div class="footer-branch-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div>
+              <strong>West End Station</strong><br>
+              <span style="font-size: 0.82rem;">304 Rail Depot Rd • Wed-Mon 8-5</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 4: Member Portal CTA -->
+        <div>
+          <h4 class="footer-col-title">Member Portal</h4>
+          <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;">
+            Already a member? Sign in to manage reservations, checkouts & dues.
+          </p>
+          <a href="login.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; padding-block: 10px;">
+            <i class="bi bi-box-arrow-in-right"></i> Member Log In
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 TOOLHUB Community Shared Library. All rights reserved.</div>
+        <ul class="footer-legal-links">
+          <li><a href="membership.html">Rules & Terms</a></li>
+          <li><a href="how-it-works.html">Safety Guidelines</a></li>
+          <li><a href="contact.html">Support</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

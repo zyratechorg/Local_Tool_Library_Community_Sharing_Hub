@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOOLHUB | Workshop & Community Sharing</title>
+  <meta name="description" content="Explore our community workshop, featured tool collections, sustainability metrics, and neighbor projects at TOOLHUB.">
+  
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="bi bi-tools"></i></div>
+          <span>TOOLHUB</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="home2.html" class="nav-link active">Home 2</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="catalog.html" class="nav-link">Catalog</a></li>
+          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="membership.html" class="nav-link">Membership</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn theme-toggle-btn" title="Toggle Light/Dark Theme" aria-label="Toggle Theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <button class="icon-btn rtl-toggle-btn" title="Toggle RTL Layout" aria-label="Toggle RTL">
+            <span>RTL</span>
+          </button>
+          <a href="dashboard.html" class="icon-btn" title="Dashboard">
+            <i class="bi bi-grid-fill"></i>
+          </a>
+          <a href="login.html" class="btn btn-primary btn-sm"><i class="bi bi-box-arrow-in-right"></i> Log In</a>
+
+          <button class="icon-btn mobile-toggle" aria-label="Open Navigation Menu">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="mobile-nav-drawer">
+    <ul class="mobile-menu-list">
+      <li><a href="index.html" class="mobile-menu-link">Home <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="home2.html" class="mobile-menu-link">Home 2 <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="about.html" class="mobile-menu-link">About Us <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="catalog.html" class="mobile-menu-link">Catalog <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="how-it-works.html" class="mobile-menu-link">How It Works <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="membership.html" class="mobile-menu-link">Membership <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="contact.html" class="mobile-menu-link">Contact Us <i class="bi bi-chevron-right"></i></a></li>
+    </ul>
+
+    <div class="mobile-drawer-controls">
+      <div class="mobile-toggles-row">
+        <button class="icon-btn theme-toggle-btn" title="Toggle Light/Dark Theme">
+          <i class="bi bi-moon-stars-fill"></i>
+        </button>
+        <button class="icon-btn rtl-toggle-btn" title="Toggle RTL Layout">
+          <span>RTL</span>
+        </button>
+        <a href="dashboard.html" class="icon-btn" title="Dashboard">
+          <i class="bi bi-grid-fill"></i>
+        </a>
+      </div>
+      <a href="login.html" class="btn btn-primary" style="width: 100%;"><i class="bi bi-box-arrow-in-right"></i> Log In</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ALTERNATIVE HERO VARIANT -->
+    <section class="hero" style="background: linear-gradient(180deg, var(--bg-surface-elevated) 0%, var(--bg-primary) 100%); padding-block: 80px 100px;">
+      <div class="container text-center" style="text-align: center; max-width: 900px; margin-inline: auto;">
+        <div class="eyebrow" style="justify-content: center;">TOOLHUB Community Workshop & Equipment Sharing</div>
+        <h1 style="font-size: clamp(2.5rem, 6vw, 4.2rem); margin-block: 16px 20px; line-height: 1.1;">
+          EQUIP YOUR NEIGHBORHOOD.<br><span style="color: var(--brand-green);">SHARE THE TOOLS YOU NEED.</span>
+        </h1>
+        <p style="font-size: 1.2rem; max-width: 680px; margin-inline: auto; margin-bottom: 32px;">
+          TOOLHUB gives thousands of local residents affordable access to professional woodworking, lawn maintenance, power tools, and repair machinery.
+        </p>
+
+        <div class="hero-2-cta-wrap">
+          <a href="catalog.html" class="btn btn-primary hero-cta-btn"><i class="bi bi-grid-3x3-gap"></i> Explore Tool Collection</a>
+          <a href="login.html" class="btn btn-clay hero-cta-btn"><i class="bi bi-box-arrow-in-right"></i> Log In to Dashboard</a>
+        </div>
+
+        <!-- Live Activity Stats Banner -->
+        <div class="hero-stats-banner">
+          <div class="hero-stat-item">
+            <div class="hero-stat-num" style="color: var(--brand-green);">487+</div>
+            <div class="hero-stat-label">Active Tools Ready</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="hero-stat-num" style="color: var(--brand-clay);">3</div>
+            <div class="hero-stat-label">Neighborhood Branches</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="hero-stat-num" style="color: var(--brand-green);">$145K+</div>
+            <div class="hero-stat-label">Saved by Members</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNIQUE SECTION 1 — LIVE WORKSHOPS & REPAIR CAFÉ EVENTS SCHEDULE -->
+    <section class="section-spacing container">
+      <div class="section-header">
+        <div class="eyebrow"><i class="bi bi-calendar-event"></i> Hands-On Skill Share</div>
+        <h2>UPCOMING WORKSHOPS & REPAIR CAFÉS</h2>
+        <p style="margin-top: 8px;">Learn machinery maintenance, join DIY carpentry classes, or bring broken household items to repair with expert mentors.</p>
+      </div>
+
+      <div class="events-grid">
+        <!-- Event Card 1 -->
+        <div class="event-card">
+          <div class="event-date-badge">
+            <span class="live-dot"></span> Sat, Oct 03 • 10:00 AM
+          </div>
+          <span class="tool-category" style="margin-bottom: 8px;">Woodworking & Carpentry</span>
+          <h3 style="font-size: 1.2rem; margin-bottom: 8px;">Router & Table Joinery Masterclass</h3>
+          <p style="font-size: 0.9rem; margin-bottom: 16px;">
+            Learn plunge router setups, mortise & tenon joints, and edge profiling techniques in our Northside workshop.
+          </p>
+          <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">
+            <i class="bi bi-person-badge"></i> Instructor: David Chen • Northside Hub
+          </div>
+          <div class="event-spots-count">
+            <span><i class="bi bi-people-fill"></i> 4 Seats Remaining</span>
+            <button class="btn btn-primary btn-sm" onclick="handleEventRSVP('Router & Table Joinery Masterclass', 'Oct 03')">
+              RSVP Free
+            </button>
+          </div>
+        </div>
+
+        <!-- Event Card 2 -->
+        <div class="event-card" style="border-color: var(--brand-clay);">
+          <div class="event-date-badge" style="background-color: #FDF3E7; color: var(--brand-clay);">
+            <span class="live-dot" style="background-color: var(--brand-clay);"></span> Sun, Oct 04 • 1:00 PM
+          </div>
+          <span class="tool-category" style="margin-bottom: 8px; color: var(--brand-clay);">Sustainability & Repair</span>
+          <h3 style="font-size: 1.2rem; margin-bottom: 8px;">Neighborhood Appliance Repair Café</h3>
+          <p style="font-size: 0.9rem; margin-bottom: 16px;">
+            Don't throw it out! Bring lamps, blenders, or power tools and fix them together with volunteer engineers.
+          </p>
+          <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">
+            <i class="bi bi-person-badge"></i> Lead: Samantha Wright • Eastside Workshop
+          </div>
+          <div class="event-spots-count" style="color: var(--brand-green);">
+            <span><i class="bi bi-people-fill"></i> Open Walk-in</span>
+            <button class="btn btn-clay btn-sm" onclick="handleEventRSVP('Appliance Repair Café', 'Oct 04')">
+              RSVP Free
+            </button>
+          </div>
+        </div>
+
+        <!-- Event Card 3 -->
+        <div class="event-card">
+          <div class="event-date-badge">
+            <span class="live-dot"></span> Wed, Oct 07 • 6:00 PM
+          </div>
+          <span class="tool-category" style="margin-bottom: 8px;">Lawn & Garden</span>
+          <h3 style="font-size: 1.2rem; margin-bottom: 8px;">Lawn Equipment Winterization Lab</h3>
+          <p style="font-size: 0.9rem; margin-bottom: 16px;">
+            Step-by-step guide on draining fuel, changing spark plugs, and sharpening blades before winter storage.
+          </p>
+          <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">
+            <i class="bi bi-person-badge"></i> Instructor: Carlos Ruiz • West End Depot
+          </div>
+          <div class="event-spots-count">
+            <span><i class="bi bi-people-fill"></i> 6 Seats Remaining</span>
+            <button class="btn btn-primary btn-sm" onclick="handleEventRSVP('Lawn Equipment Winterization', 'Oct 07')">
+              RSVP Free
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED WORKSHOP HIGHLIGHT -->
+    <section class="section-spacing container">
+      <div class="hero-grid" style="align-items: center;">
+        <div class="hero-media">
+          <img src="assets/images/workshop-community.webp" alt="Community members working in workshop" class="hero-img">
+        </div>
+        <div class="hero-content">
+          <div class="eyebrow">Shared Space</div>
+          <h2>OUR COMMUNITY WORKSHOP</h2>
+          <p>
+            Beyond borrowing equipment to take home, members have access to our fully equipped bench spaces, safety gear, and volunteer master craftspeople.
+          </p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px; margin-block: 16px;">
+            <li style="display: flex; gap: 10px; align-items: center;"><i class="bi bi-check-circle-fill" style="color: var(--brand-green);"></i> Weekly woodworking & tool safety classes</li>
+            <li style="display: flex; gap: 10px; align-items: center;"><i class="bi bi-check-circle-fill" style="color: var(--brand-green);"></i> Heavy stationary machinery access</li>
+            <li style="display: flex; gap: 10px; align-items: center;"><i class="bi bi-check-circle-fill" style="color: var(--brand-green);"></i> Repair cafes for restoring broken appliances</li>
+          </ul>
+          <a href="about.html" class="btn btn-secondary"><i class="bi bi-info-circle"></i> Learn About Our Mission</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNIQUE SECTION 2 — EQUIPMENT MAINTENANCE & TRANSPARENCY LAB (IMAGE SECTION, NO ICONS) -->
+    <section class="section-spacing container">
+      <div class="maint-container">
+        <div class="section-header" style="margin-bottom: 24px;">
+          <div class="eyebrow">Quality & Safety First</div>
+          <h2>4-STEP EQUIPMENT MAINTENANCE LAB</h2>
+          <p style="margin-top: 6px;">Click through our inspection steps to see how every tool is disinfected, tested, and calibrated before checkout.</p>
+        </div>
+
+        <div class="maint-image-layout">
+          <div class="maint-media-box">
+            <img src="assets/images/hand-tools.webp" alt="Tool maintenance and safety inspection" class="maint-media-img">
+            <div class="maint-media-badge">100% Certified Safety Inspection</div>
+          </div>
+
+          <div>
+            <div class="maint-steps-row">
+              <button class="maint-step-btn active" data-maint-step="1" onclick="switchMaintStep('1')">
+                <div class="maint-step-num">1</div>
+                <strong style="font-size: 0.9rem;">Visual & Electrical</strong>
+                <span style="font-size: 0.78rem; color: var(--text-muted);">Ground & Switch Test</span>
+              </button>
+              <button class="maint-step-btn" data-maint-step="2" onclick="switchMaintStep('2')">
+                <div class="maint-step-num">2</div>
+                <strong style="font-size: 0.9rem;">Ultrasonic Wash</strong>
+                <span style="font-size: 0.78rem; color: var(--text-muted);">Resin & Sap Cleaning</span>
+              </button>
+              <button class="maint-step-btn" data-maint-step="3" onclick="switchMaintStep('3')">
+                <div class="maint-step-num">3</div>
+                <strong style="font-size: 0.9rem;">Diamond Sharpening</strong>
+                <span style="font-size: 0.78rem; color: var(--text-muted);">Laser Bevel Check</span>
+              </button>
+              <button class="maint-step-btn" data-maint-step="4" onclick="switchMaintStep('4')">
+                <div class="maint-step-num">4</div>
+                <strong style="font-size: 0.9rem;">Battery Calibration</strong>
+                <span style="font-size: 0.78rem; color: var(--text-muted);">Capacity Cycle Test</span>
+              </button>
+            </div>
+
+            <div class="maint-display-card">
+              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+                <h3 id="maint-title" style="font-size: 1.25rem;">1. Visual & Electrical Ground Testing</h3>
+                <div style="font-size: 0.9rem; font-weight: 700; color: var(--brand-green);">
+                  Pass Rate: <span id="maint-percent-val">100%</span>
+                </div>
+              </div>
+
+              <p id="maint-desc" style="font-size: 0.92rem; color: var(--text-muted);">
+                Every power tool cord, casing, battery latch, and power switch undergoes multi-point insulation testing before returning to shelf storage.
+              </p>
+
+              <div class="progress-track">
+                <div class="progress-fill" id="maint-progress-fill" style="width: 100%;"></div>
+              </div>
+
+              <ul id="maint-checklist" style="list-style: none; display: flex; flex-direction: column; gap: 8px; margin-top: 6px;">
+                <li style="display: flex; gap: 8px; align-items: center; font-size: 0.88rem;">
+                  <span style="color: var(--brand-green); font-weight: 800;">✓</span> Zero fraying on 120V power cords
+                </li>
+                <li style="display: flex; gap: 8px; align-items: center; font-size: 0.88rem;">
+                  <span style="color: var(--brand-green); font-weight: 800;">✓</span> Safety trigger switch auto-release verified
+                </li>
+                <li style="display: flex; gap: 8px; align-items: center; font-size: 0.88rem;">
+                  <span style="color: var(--brand-green); font-weight: 800;">✓</span> Battery terminal contacts clean & corrosion-free
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR TOOLS SHOWCASE -->
+    <section class="why-section section-spacing">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Most Borrowed</div>
+          <h2>POPULAR EQUIPMENT THIS SEASON</h2>
+          <p>High-demand power tools and garden machinery available for immediate online hold.</p>
+        </div>
+
+        <div class="tools-grid">
+          <div class="tool-card">
+            <div class="tool-card-thumb"><img src="assets/images/power-tools.webp" alt="Cordless Drill Kit"></div>
+            <div class="tool-card-body">
+              <div class="tool-meta">
+                <span class="tool-category">Power Tools</span>
+                <span class="badge badge-available"><i class="bi bi-dot"></i> Available</span>
+              </div>
+              <h3>Cordless Drill Kit 18V</h3>
+              <p style="font-size: 0.85rem;">High torque 18V lithium-ion drill with 2 batteries and carrying case.</p>
+              <div class="tool-actions">
+                <a href="catalog.html" class="btn btn-primary btn-sm">Reserve in Catalog</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-card-thumb"><img src="assets/images/gardening-tools.webp" alt="Lawn Aerator"></div>
+            <div class="tool-card-body">
+              <div class="tool-meta">
+                <span class="tool-category">Gardening</span>
+                <span class="badge badge-available"><i class="bi bi-dot"></i> Available</span>
+              </div>
+              <h3>Garden Rototiller 13.5A</h3>
+              <p style="font-size: 0.85rem;">Electric garden tiller for prepping vegetable garden beds and turning soil.</p>
+              <div class="tool-actions">
+                <a href="catalog.html" class="btn btn-primary btn-sm">Reserve in Catalog</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-card-thumb"><img src="assets/images/woodworking.webp" alt="Orbital Sander"></div>
+            <div class="tool-card-body">
+              <div class="tool-meta">
+                <span class="tool-category">Woodworking</span>
+                <span class="badge badge-available"><i class="bi bi-dot"></i> Available</span>
+              </div>
+              <h3>Random Orbital Sander</h3>
+              <p style="font-size: 0.85rem;">Smooth finish orbital sander with dust collector for furniture projects.</p>
+              <div class="tool-actions">
+                <a href="catalog.html" class="btn btn-primary btn-sm">Reserve in Catalog</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNIQUE SECTION 3 — NEIGHBORHOOD BRANCH NETWORK & DISPATCH MAP -->
+    <section class="section-spacing container">
+      <div class="section-header">
+        <div class="eyebrow">Local Pickup Network</div>
+        <h2>NEIGHBORHOOD BRANCH DISPATCH HUBS</h2>
+        <p style="margin-top: 8px;">Select a branch to view inventory specializations, hours, and direct pickup contacts.</p>
+      </div>
+
+      <div class="branch-explorer-grid">
+        <div class="branch-node-list">
+          <div class="branch-node-item active" data-branch="northside" onclick="switchBranchNode('northside')">
+            <div>
+              <strong style="display: block; font-size: 1.05rem;">Northside Main Library</strong>
+              <span style="font-size: 0.85rem; color: var(--text-muted);">142 Workshop Way • Mon-Sat 8-6</span>
+            </div>
+            <span class="badge badge-available">182 Tools</span>
+          </div>
+
+          <div class="branch-node-item" data-branch="eastside" onclick="switchBranchNode('eastside')">
+            <div>
+              <strong style="display: block; font-size: 1.05rem;">Eastside Workshop Hub</strong>
+              <span style="font-size: 0.85rem; color: var(--text-muted);">88 Maker Alley • Tue-Sun 9-7</span>
+            </div>
+            <span class="badge badge-available">145 Tools</span>
+          </div>
+
+          <div class="branch-node-item" data-branch="westend" onclick="switchBranchNode('westend')">
+            <div>
+              <strong style="display: block; font-size: 1.05rem;">West End Station Depot</strong>
+              <span style="font-size: 0.85rem; color: var(--text-muted);">304 Rail Depot Rd • Wed-Mon 8-5</span>
+            </div>
+            <span class="badge badge-available">160 Tools</span>
+          </div>
+        </div>
+
+        <div class="branch-detail-box">
+          <div class="badge badge-available" style="margin-bottom: 12px; font-size: 0.8rem;">
+            Hub Open Today
+          </div>
+          <h3 id="branch-detail-name" style="font-size: 1.5rem; margin-bottom: 8px;">Northside Main Library & Tool Hub</h3>
+          <p id="branch-detail-addr" style="font-size: 0.95rem; color: var(--brand-clay); font-weight: 600; margin-bottom: 16px;">
+            142 Workshop Way, Northside District
+          </p>
+
+          <div style="background-color: var(--bg-tertiary); padding: 20px; border-radius: var(--radius-md); display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; font-size: 0.9rem;">
+            <div><strong>Operating Hours:</strong> <span id="branch-detail-hours">Monday – Saturday: 8:00 AM – 6:00 PM</span></div>
+            <div><strong>Active Inventory:</strong> <span id="branch-detail-count" style="color: var(--brand-green); font-weight: 700;">182 Tools Available Today</span></div>
+            <div><strong>Branch Lead:</strong> <span id="branch-detail-mgr">David Chen (Master Craftsman) • (555) 234-5678</span></div>
+            <div><strong>Specialty Collection:</strong> <span id="branch-detail-spec">Heavy Woodworking, Stationary Saws, Landscaping Equipment</span></div>
+          </div>
+
+          <a href="catalog.html" class="btn btn-primary" style="width: 100%; justify-content: center;">
+            Browse Northside Inventory
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNIQUE SECTION 4 — SUSTAINABILITY & CIRCULAR ECONOMY (IMAGE GRID SECTION, NO ICONS) -->
+    <section class="section-spacing container" style="margin-bottom: 60px;">
+      <div class="section-header">
+        <div class="eyebrow">Ecological Footprint</div>
+        <h2>SUSTAINABILITY & CIRCULAR ECONOMY MILESTONES</h2>
+        <p style="margin-top: 8px;">By sharing tools instead of purchasing individual equipment, our community achieves massive environmental impact.</p>
+      </div>
+
+      <div class="eco-grid">
+        <div class="eco-img-card">
+          <div class="eco-card-thumb">
+            <img src="assets/images/gardening-tools.webp" alt="Backyard gardening and sustainability">
+          </div>
+          <div class="eco-card-content">
+            <div class="eco-num">3,420</div>
+            <strong style="display: block; font-size: 0.95rem; margin-bottom: 6px;">Trees Saved Equivalent</strong>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Prevented raw steel & plastic tool manufacturing demand.</p>
+          </div>
+        </div>
+
+        <div class="eco-img-card clay">
+          <div class="eco-card-thumb">
+            <img src="assets/images/tool-library.webp" alt="Tool library shelves and recycling">
+          </div>
+          <div class="eco-card-content">
+            <div class="eco-num">14.2 Tons</div>
+            <strong style="display: block; font-size: 0.95rem; margin-bottom: 6px;">E-Waste Diverted</strong>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Prevented short-lived power tools from entering local landfills.</p>
+          </div>
+        </div>
+
+        <div class="eco-img-card">
+          <div class="eco-card-thumb">
+            <img src="assets/images/diy-project.webp" alt="Energy conservation DIY woodworking">
+          </div>
+          <div class="eco-card-content">
+            <div class="eco-num">84,000 kWh</div>
+            <strong style="display: block; font-size: 0.95rem; margin-bottom: 6px;">Energy Conserved</strong>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Shared battery charging infrastructure efficiency across branches.</p>
+          </div>
+        </div>
+
+        <div class="eco-img-card clay">
+          <div class="eco-card-thumb">
+            <img src="assets/images/member-workshop.webp" alt="Community members working together">
+          </div>
+          <div class="eco-card-content">
+            <div class="eco-num">1,850+</div>
+            <strong style="display: block; font-size: 0.95rem; margin-bottom: 6px;">Neighbor Connections</strong>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">DIY advice, repair cafe sessions, and skill-shares facilitated.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand Info -->
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon"><i class="bi bi-tools"></i></div>
+            <span>TOOLHUB</span>
+          </div>
+          <p class="footer-desc">
+            <strong>BORROW MORE. BUY LESS. BUILD TOGETHER.</strong><br>
+            A non-profit community tool sharing platform serving local neighborhoods with professional equipment, skills workshops, and sustainable living utility.
+          </p>
+          <div class="footer-status-badge">
+            <i class="bi bi-broadcast"></i> 3 Local Hubs Open Today
+          </div>
+          <div class="footer-social-row">
+            <a href="#" class="social-icon-btn" title="Follow on X (Twitter)" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-icon-btn" title="Follow on Instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon-btn" title="Follow on Facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-icon-btn" title="Follow on LinkedIn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-icon-btn" title="Watch on YouTube" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html" class="footer-link"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="home2.html" class="footer-link"><i class="bi bi-chevron-right"></i> Home 2</a></li>
+            <li><a href="catalog.html" class="footer-link"><i class="bi bi-chevron-right"></i> Tool Catalog</a></li>
+            <li><a href="membership.html" class="footer-link"><i class="bi bi-chevron-right"></i> Membership Plans</a></li>
+            <li><a href="how-it-works.html" class="footer-link"><i class="bi bi-chevron-right"></i> How It Works</a></li>
+            <li><a href="about.html" class="footer-link"><i class="bi bi-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html" class="footer-link"><i class="bi bi-chevron-right"></i> Contact & Locations</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Branch Locations -->
+        <div>
+          <h4 class="footer-col-title">Branch Locations</h4>
+          <div class="footer-branch-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div>
+              <strong>Northside Main Library</strong><br>
+              <span style="font-size: 0.82rem;">142 Workshop Way • Mon-Sat 8-6</span>
+            </div>
+          </div>
+          <div class="footer-branch-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div>
+              <strong>Eastside Workshop Hub</strong><br>
+              <span style="font-size: 0.82rem;">88 Maker Alley • Tue-Sun 9-7</span>
+            </div>
+          </div>
+          <div class="footer-branch-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div>
+              <strong>West End Station</strong><br>
+              <span style="font-size: 0.82rem;">304 Rail Depot Rd • Wed-Mon 8-5</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 4: Member Portal CTA -->
+        <div>
+          <h4 class="footer-col-title">Member Portal</h4>
+          <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;">
+            Already a member? Sign in to manage reservations, checkouts & dues.
+          </p>
+          <a href="login.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; padding-block: 10px;">
+            <i class="bi bi-box-arrow-in-right"></i> Member Log In
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 TOOLHUB Community Shared Library. All rights reserved.</div>
+        <ul class="footer-legal-links">
+          <li><a href="membership.html">Rules & Terms</a></li>
+          <li><a href="how-it-works.html">Safety Guidelines</a></li>
+          <li><a href="contact.html">Support</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

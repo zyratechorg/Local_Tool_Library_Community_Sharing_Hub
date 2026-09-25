@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us & Branch Locations | TOOLHUB</title>
+  <meta name="description" content="Get in touch with TOOLHUB. Find branch addresses, operating hours, enquiry forms, social channels, and Google Maps directions.">
+  
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="bi bi-tools"></i></div>
+          <span>TOOLHUB</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="home2.html" class="nav-link">Home 2</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="catalog.html" class="nav-link">Catalog</a></li>
+          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="membership.html" class="nav-link">Membership</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn theme-toggle-btn" title="Toggle Light/Dark Theme">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <button class="icon-btn rtl-toggle-btn" title="Toggle RTL Layout">
+            <span>RTL</span>
+          </button>
+          <a href="dashboard.html" class="icon-btn" title="Dashboard">
+            <i class="bi bi-grid-fill"></i>
+          </a>
+          <a href="login.html" class="btn btn-primary btn-sm"><i class="bi bi-box-arrow-in-right"></i> Log In</a>
+
+          <button class="icon-btn mobile-toggle" aria-label="Open Menu">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-nav-drawer">
+    <ul class="mobile-menu-list">
+      <li><a href="index.html" class="mobile-menu-link">Home <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="home2.html" class="mobile-menu-link">Home 2 <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="about.html" class="mobile-menu-link">About Us <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="catalog.html" class="mobile-menu-link">Catalog <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="how-it-works.html" class="mobile-menu-link">How It Works <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="membership.html" class="mobile-menu-link">Membership <i class="bi bi-chevron-right"></i></a></li>
+      <li><a href="contact.html" class="mobile-menu-link">Contact Us <i class="bi bi-chevron-right"></i></a></li>
+    </ul>
+    <div class="mobile-drawer-controls">
+      <div class="mobile-toggles-row">
+        <button class="icon-btn theme-toggle-btn" title="Toggle Light/Dark Theme">
+          <i class="bi bi-moon-stars-fill"></i>
+        </button>
+        <button class="icon-btn rtl-toggle-btn" title="Toggle RTL Layout">
+          <span>RTL</span>
+        </button>
+        <a href="dashboard.html" class="icon-btn" title="Dashboard">
+          <i class="bi bi-grid-fill"></i>
+        </a>
+      </div>
+      <a href="login.html" class="btn btn-primary" style="width: 100%;"><i class="bi bi-box-arrow-in-right"></i> Log In</a>
+    </div>
+  </div>
+
+  <section class="inner-page-hero hero-contact">
+    <div class="inner-hero-content">
+      <div class="eyebrow">Get In Touch</div>
+      <h1>Contact Our TOOLHUB Team</h1>
+      <p>Have questions about tool availability, membership, or donating equipment? Send us a message or visit one of our branch desks.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- CONTACT GRID: ENQUIRY FORM + CONTACT DETAILS -->
+    <section class="contact-grid">
+      <!-- Send Message / Premium Enquiry Card -->
+      <div class="contact-form-card">
+        <div class="enquiry-card-header">
+          <div class="enquiry-card-icon">
+            <i class="bi bi-chat-left-dots-fill"></i>
+          </div>
+          <div class="enquiry-card-title">
+            <h3>Send an Enquiry</h3>
+            <p>Fill out the form below and a team member will reply within 24 hours.</p>
+          </div>
+        </div>
+        
+        <form id="public-contact-form">
+          <div class="form-group" style="margin-bottom: 16px;">
+            <label class="form-label">Full Name</label>
+            <input type="text" id="contact-name" class="form-control" placeholder="Alex Morgan" required>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 16px;">
+            <label class="form-label">Email Address</label>
+            <input type="email" id="contact-email" class="form-control" placeholder="alex@example.com" required>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 16px;">
+            <label class="form-label">Inquiry Type</label>
+            <select id="contact-type" class="form-control" required>
+              <option value="" disabled selected>Select an Inquiry Category</option>
+              <option value="General Inquiry">General Inquiry</option>
+              <option value="Tool Reservation Question">Tool Reservation Question</option>
+              <option value="Workshop & Events">Workshop & Events</option>
+              <option value="Membership Assistance">Membership Assistance</option>
+              <option value="Tool Donation">Equipment Donation</option>
+            </select>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 16px;">
+            <label class="form-label">Subject</label>
+            <input type="text" id="contact-subject" class="form-control" placeholder="Question about pressure washer availability" required>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 24px;">
+            <label class="form-label">Message</label>
+            <textarea id="contact-message" class="form-control" rows="5" placeholder="Write your enquiry details here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding-block: 12px;"><i class="bi bi-send-fill"></i> Send Message</button>
+        </form>
+      </div>
+
+      <!-- Address, Contact Details & Social Media -->
+      <div class="contact-info-card">
+        <h3>Branch Addresses & Contact Details</h3>
+
+        <div class="contact-detail-item">
+          <div class="contact-detail-icon"><i class="bi bi-geo-alt-fill"></i></div>
+          <div>
+            <strong>Northside Main Library (Headquarters)</strong>
+            <p style="font-size: 0.88rem; margin-top: 2px;">412 Workshop Way, Northside District, NY 10024</p>
+          </div>
+        </div>
+
+        <div class="contact-detail-item">
+          <div class="contact-detail-icon"><i class="bi bi-building"></i></div>
+          <div>
+            <strong>Eastside Hub & West End Station</strong>
+            <p style="font-size: 0.88rem; margin-top: 2px;">Eastside: 88 Craft Ave | West End: 104 Station Road</p>
+          </div>
+        </div>
+
+        <div class="contact-detail-item">
+          <div class="contact-detail-icon"><i class="bi bi-telephone-fill"></i></div>
+          <div>
+            <strong>Phone Contact</strong>
+            <p style="font-size: 0.88rem; margin-top: 2px;">(555) 382-7744 (Branch Desk)</p>
+          </div>
+        </div>
+
+        <div class="contact-detail-item">
+          <div class="contact-detail-icon"><i class="bi bi-envelope-fill"></i></div>
+          <div>
+            <strong>Email Support</strong>
+            <p style="font-size: 0.88rem; margin-top: 2px;">hello@toolhub.org</p>
+          </div>
+        </div>
+
+        <div class="contact-detail-item">
+          <div class="contact-detail-icon"><i class="bi bi-clock-fill"></i></div>
+          <div>
+            <strong>Borrowing Hours</strong>
+            <p style="font-size: 0.88rem; margin-top: 2px;">Tue–Fri: 10:00 AM – 6:00 PM | Sat–Sun: 9:00 AM – 5:00 PM</p>
+          </div>
+        </div>
+
+        <!-- Social Icons (Strictly using modern X icon bi-twitter-x, no old Twitter icon!) -->
+        <div style="border-top: 1px solid var(--border-color); padding-top: 20px;">
+          <h4 style="font-size: 1rem; margin-bottom: 12px;">Connect With Our Community</h4>
+          <div class="social-links-row">
+            <a href="#" class="social-icon-btn" title="Follow on X (Twitter)" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-icon-btn" title="Follow on Instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon-btn" title="Follow on Facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-icon-btn" title="Follow on LinkedIn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-icon-btn" title="Watch on YouTube" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOOGLE MAP SECTION -->
+    <section>
+      <div class="section-header" style="margin-bottom: 24px;">
+        <div class="eyebrow">Find Your Nearest Branch</div>
+        <h2>GOOGLE MAP LOCATION</h2>
+      </div>
+
+      <div class="map-container">
+        <iframe 
+          title="TOOLHUB Branch Location Map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.11976397304603!3d40.69767010000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand Info -->
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon"><i class="bi bi-tools"></i></div>
+            <span>TOOLHUB</span>
+          </div>
+          <p class="footer-desc">
+            <strong>BORROW MORE. BUY LESS. BUILD TOGETHER.</strong><br>
+            A non-profit community tool sharing platform serving local neighborhoods with professional equipment, skills workshops, and sustainable living utility.
+          </p>
+          <div class="footer-status-badge">
+            <i class="bi bi-broadcast"></i> 3 Local Hubs Open Today
+          </div>
+          <div class="footer-social-row">
+            <a href="#" class="social-icon-btn" title="Follow on X (Twitter)" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-icon-btn" title="Follow on Instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon-btn" title="Follow on Facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-icon-btn" title="Follow on LinkedIn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-icon-btn" title="Watch on YouTube" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html" class="footer-link"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li><a href="home2.html" class="footer-link"><i class="bi bi-chevron-right"></i> Home 2</a></li>
+            <li><a href="catalog.html" class="footer-link"><i class="bi bi-chevron-right"></i> Tool Catalog</a></li>
+            <li><a href="membership.html" class="footer-link"><i class="bi bi-chevron-right"></i> Membership Plans</a></li>
+            <li><a href="how-it-works.html" class="footer-link"><i class="bi bi-chevron-right"></i> How It Works</a></li>
+            <li><a href="about.html" class="footer-link"><i class="bi bi-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html" class="footer-link"><i class="bi bi-chevron-right"></i> Contact & Locations</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Branch Locations -->
+        <div>
+          <h4 class="footer-col-title">Branch Locations</h4>
+          <div class="footer-branch-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div>
+              <strong>Northside Main Library</strong><br>
+              <span style="font-size: 0.82rem;">142 Workshop Way • Mon-Sat 8-6</span>
+            </div>
+          </div>
+          <div class="footer-branch-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div>
+              <strong>Eastside Workshop Hub</strong><br>
+              <span style="font-size: 0.82rem;">88 Maker Alley • Tue-Sun 9-7</span>
+            </div>
+          </div>
+          <div class="footer-branch-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div>
+              <strong>West End Station</strong><br>
+              <span style="font-size: 0.82rem;">304 Rail Depot Rd • Wed-Mon 8-5</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 4: Member Portal CTA -->
+        <div>
+          <h4 class="footer-col-title">Member Portal</h4>
+          <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;">
+            Already a member? Sign in to manage reservations, checkouts & dues.
+          </p>
+          <a href="login.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; padding-block: 10px;">
+            <i class="bi bi-box-arrow-in-right"></i> Member Log In
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 TOOLHUB Community Shared Library. All rights reserved.</div>
+        <ul class="footer-legal-links">
+          <li><a href="membership.html">Rules & Terms</a></li>
+          <li><a href="how-it-works.html">Safety Guidelines</a></li>
+          <li><a href="contact.html">Support</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
