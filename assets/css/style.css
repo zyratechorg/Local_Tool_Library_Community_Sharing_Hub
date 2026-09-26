@@ -566,21 +566,26 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: linear-gradient(135deg, rgba(40, 89, 67, 0.12) 0%, rgba(201, 107, 75, 0.14) 100%);
-  color: var(--brand-green);
+  background: rgba(40, 89, 67, 0.14);
+  color: #17382A;
   padding: 4px 16px;
   border-radius: var(--radius-full);
-  border: 1.5px solid rgba(40, 89, 67, 0.35);
-  box-shadow: 0 4px 12px rgba(40, 89, 67, 0.08);
+  border: 1.5px solid rgba(40, 89, 67, 0.45);
+  box-shadow: 0 4px 12px rgba(40, 89, 67, 0.12);
   transition: opacity 0.25s ease, transform 0.25s ease;
   vertical-align: middle;
   font-size: 0.82em;
+  font-weight: 800;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
 }
 
 [data-theme="dark"] .rotating-tool-pill {
-  background: linear-gradient(135deg, rgba(45, 212, 191, 0.18) 0%, rgba(251, 146, 60, 0.18) 100%);
-  color: #4ade80;
-  border-color: rgba(45, 212, 191, 0.45);
+  background: rgba(45, 212, 191, 0.22);
+  color: #2dd4bf;
+  border-color: #2dd4bf;
+  box-shadow: 0 0 16px rgba(45, 212, 191, 0.35);
+  text-shadow: 0 0 1px rgba(45, 212, 191, 0.6);
 }
 
 .rotating-tool-pill.fade-out {
@@ -598,6 +603,10 @@ p {
   color: var(--brand-clay);
 }
 
+[data-theme="dark"] .animated-tool-icon {
+  color: #fb923c;
+}
+
 @keyframes toolPulse {
   0%, 100% { transform: scale(1) rotate(0deg); }
   50% { transform: scale(1.2) rotate(12deg); }
@@ -605,6 +614,7 @@ p {
 
 .gradient-headline {
   background: linear-gradient(135deg, var(--brand-green) 0%, #16a34a 50%, var(--brand-clay) 100%);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
@@ -612,6 +622,7 @@ p {
 
 [data-theme="dark"] .gradient-headline {
   background: linear-gradient(135deg, #2dd4bf 0%, #4ade80 50%, #fb923c 100%);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -1756,19 +1767,6 @@ p {
 /* --- Responsive Rules --- */
 @media (max-width: 1024px) {
   :root { --container-padding: 24px; }
-  .hero-grid { grid-template-columns: 1fr; }
-  .benefits-grid { grid-template-columns: repeat(2, 1fr); }
-  .categories-grid { grid-template-columns: repeat(2, 1fr); }
-  .premium-workflow-grid { grid-template-columns: repeat(2, 1fr); }
-  .workflow-track-line { display: none; }
-  .stories-grid { grid-template-columns: repeat(2, 1fr); }
-  .tools-grid { grid-template-columns: repeat(2, 1fr); }
-  .plans-grid { grid-template-columns: 1fr; max-width: 500px; margin-inline: auto; }
-  .contact-grid { grid-template-columns: 1fr; }
-  .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 36px; }
-}
-
-@media (max-width: 992px) {
   .header {
     position: fixed;
     top: 0;
@@ -1786,6 +1784,7 @@ p {
     padding-inline: 16px;
   }
   .mobile-nav-drawer {
+    display: flex;
     top: 72px;
   }
   .nav-links,
@@ -1796,11 +1795,49 @@ p {
   .nav-actions > .mobile-toggle {
     display: flex !important;
   }
+  .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+  .hero-content {
+    align-items: center;
+    text-align: center;
+  }
+  .hero-content .eyebrow {
+    align-self: center;
+    text-align: center;
+  }
+  .hero-title {
+    text-align: center;
+  }
+  .hero-desc {
+    text-align: center;
+    margin-inline: auto;
+  }
+  .hero-quick-tools-bar {
+    justify-content: center;
+    width: 100%;
+  }
+  .hero-actions {
+    justify-content: center;
+    width: 100%;
+  }
+  .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+  .categories-grid { grid-template-columns: repeat(2, 1fr); }
+  .premium-workflow-grid { grid-template-columns: repeat(2, 1fr); }
+  .workflow-track-line { display: none; }
+  .stories-grid { grid-template-columns: repeat(2, 1fr); }
+  .tools-grid { grid-template-columns: repeat(2, 1fr); }
+  .plans-grid { grid-template-columns: 1fr; max-width: 500px; margin-inline: auto; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 36px; }
 }
 
 @media (max-width: 640px) {
   :root { --container-padding: 20px; }
   .mobile-nav-drawer { display: flex; }
+
+  .hero-title {
+    font-size: clamp(1.75rem, 6.5vw, 2.3rem);
+    text-align: center;
+  }
 
   /* Hero 2 CTA buttons & stats banner on mobile */
   .hero-actions,
