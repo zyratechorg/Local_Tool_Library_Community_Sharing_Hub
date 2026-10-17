@@ -242,8 +242,8 @@ function renderBorrowedView() {
       alert: true
     },
     {
-      name: "Random Orbital Sander",
-      category: "Power Tools",
+      name: "Self-Propelled Cordless Lawn Mower 56V",
+      category: "Gardening",
       borrowedDate: "Sep 22, 2026",
       dueDate: "Oct 02, 2026",
       daysLeft: 6,
@@ -252,8 +252,8 @@ function renderBorrowedView() {
       alert: false
     },
     {
-      name: "Garden Rototiller / Cultivator",
-      category: "Gardening",
+      name: "Quiet Portable Inverter Generator 2200W",
+      category: "Outdoor",
       borrowedDate: "Sep 24, 2026",
       dueDate: "Oct 05, 2026",
       daysLeft: 9,

@@ -62,6 +62,11 @@
   box-shadow: var(--shadow-md);
 }
 
+[data-theme="dark"] .user-avatar,
+[data-theme="dark"] .dash-topbar-avatar {
+  color: #0d1e16;
+}
+
 .sidebar-nav {
   padding: 16px;
   display: flex;
